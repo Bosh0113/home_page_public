@@ -7,6 +7,20 @@
   "events": [
     {
       "date": {
+        "en": "Jun 11-12, 2026, Hong Kong, China",
+        "zh": "2026年6月11日-12日，香港，中国",
+        "ja": "2026年6月11日-12日, 香港 中国"
+      },
+      "name": {
+        "en": "2026 Workshop and Tutorial in GeoAI Advancements and Applications",
+        "zh": "2026 GeoAI 进展与应用研讨会及培训",
+        "ja": "2026 GeoAIの進展と応用に関するワークショップ・チュートリアル"
+      },
+      "images": "reference/20",
+      "show": true
+    },
+    {
+      "date": {
         "en": "May 23-25, 2026, Chiba, Japan",
         "zh": "2026年5月23日-25日，千叶，日本",
         "ja": "2026年5月23日-25日, 千葉 日本"
