@@ -60,7 +60,7 @@ const typeLabel = (t: string) => (t === 'Oral' ? ui.oral : t === 'Poster' ? ui.p
                       <Authors authors={p.authors} />
                     </p>
                     <p class="small">
-                      {p.event} · <span class="year">{p.date.replaceAll('-', '/')}</span>
+                      {typeof p.event === 'string' ? p.event : l(p.event, lang)} ·<span class="year">{p.date.replaceAll('-', '/')}</span>
                     </p>
                   </li>
                 ))}

@@ -197,6 +197,68 @@
         "Kazuhito Ichii",
         "Yuhei Yamamoto",
         "Wei Li",
+        "Ryuichi Hirata",
+        "Masahito Ueyama",
+        "Juhan Park",
+        "Zhi Chen",
+        "ChinaFlux-PIs",
+        "JapanFlux-PIs",
+        "KoFlux-PIs"
+      ],
+      "title": "Resolving Diurnal Evapotranspiration and Gross Primary Production across Asia–Oceania Using Flux Measurements and Himawari-8/9 Observations",
+      "type": "Poster",
+      "event": {
+        "en": "AsiaFlux Conference 2026, Bangkok, Thailand",
+        "zh": "AsiaFlux 2026 年会，泰国曼谷",
+        "ja": "AsiaFlux Conference 2026，タイ・バンコク"
+      },
+      "date": "2026-11-25"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "ChinaFlux-PIs",
+        "JapanFlux-PIs",
+        "KoFlux-PIs"
+      ],
+      "title": "Knowledge-Guided AI for Upscaling ET and GPP Using Flux Data and Geostationary Satellite Observations",
+      "type": "Poster",
+      "event": {
+        "en": "International Conference on Remote Sensing and Geoinformation (RESG2026), Beijing, China",
+        "zh": "遥感与地理信息国际会议（RESG2026），中国北京",
+        "ja": "International Conference on Remote Sensing and Geoinformation（RESG2026），中国・北京"
+      },
+      "date": "2026-10-15"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Atsushi Higuchi",
+        "Wei Yang",
+        "Munseon Beak",
+        "Masahito Ueyama"
+      ],
+      "title": "Estimation and Validation of Terrestrial Diurnal Evapotranspiration Using Geostationary Himawari-8/9 Satellites",
+      "type": "Poster",
+      "event": {
+        "en": "JpGU Meeting 2026, Chiba, Japan",
+        "zh": "日本地球科学联合（JpGU）2026 年大会，日本千叶",
+        "ja": "日本地球惑星科学連合 2026年大会（JpGU），千葉"
+      },
+      "date": "2026-05-27"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
         "Atsushi Higuchi",
         "Wei Yang",
         "Minseok Kang",
@@ -228,7 +290,7 @@
       ],
       "title": "Estimation and Analysis of Terrestrial Diurnal Evapotranspiration from Continuous Himawari-8 Satellite Observations",
       "type": "Oral",
-      "event": "AisaFlux Conference 2025, Riau, Indonesia",
+      "event": "AsiaFlux Conference 2025, Riau, Indonesia",
       "date": "2025-10-23"
     },
     {
