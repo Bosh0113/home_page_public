@@ -1,0 +1,466 @@
+{
+  "inPreparation": [
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii*",
+        "et al"
+      ],
+      "title": "Monitoring Diurnal Terrestrial Evapotranspiration over Asia–Oceania using Himawari-8/AHI Geostationary Observations",
+      "status": "submitted",
+      "firstAuthor": true
+    }
+  ],
+  "journal": [
+    {
+      "authors": [
+        "Misaki Hase",
+        "Kazuhito Ichii*",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Beichen Zhang",
+        "Wei Yang",
+        "Tomo'omi Kumagai",
+        "Yoshiaki Hata",
+        "Naoya Takamura",
+        "Chandra S. Deshmukh",
+        "Masahito Ueyama",
+        "Hiroki Yoshioka",
+        "Tomoaki Miura"
+      ],
+      "title": "Exploring the optimal geometry of satellites Himawari-8/9 to monitor seasonal variation in vegetation dynamics across Southeast Asia",
+      "venue": "Environmental Research Letters",
+      "details": "20(12), 124001",
+      "year": 2025,
+      "doi": "10.1088/1748-9326/ae0f42",
+      "firstAuthor": false
+    },
+    {
+      "authors": [
+        "Munseon Beak",
+        "Kazuhito Ichii*",
+        "Yuhei Yamamoto",
+        "Ruci Wang",
+        "Beichen Zhang",
+        "Ram C. Sharma",
+        "Tetsuya Hiyama"
+      ],
+      "title": "Land cover classification for Siberia leveraging diverse global land cover datasets",
+      "venue": "Progress in Earth and Planetary Science",
+      "details": "12, 3",
+      "year": 2025,
+      "doi": "10.1186/s40645-024-00672-5",
+      "firstAuthor": false
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii*",
+        "Wei Li",
+        "Yuhei Yamamoto",
+        "Wei Yang",
+        "Ram C. Sharma",
+        "Hiroki Yoshioka",
+        "Kenta Obata",
+        "Masayuki Matsuoka",
+        "Tomoaki Miura"
+      ],
+      "title": "Evaluation of Himawari-8/AHI land surface reflectance at mid-latitudes using LEO sensors with off-nadir observation",
+      "venue": "Remote Sensing of Environment",
+      "details": "316, 114491",
+      "year": 2025,
+      "doi": "10.1016/j.rse.2024.114491",
+      "firstAuthor": true
+    },
+    {
+      "authors": [
+        "Wei Li",
+        "Kazuhito Ichii*",
+        "Beichen Zhang",
+        "Yuhei Yamamoto",
+        "Wei Yang",
+        "Tomoaki Miura",
+        "Hiroki Yoshioka",
+        "Masayuki Matsuoka",
+        "Kenta Obata",
+        "Ram C. Sharma",
+        "Hirokazu Yamamoto",
+        "Hitoshi Irie",
+        "Pradeep Khatri",
+        "Ben Liley",
+        "Isamu Morino",
+        "Hideaki Takenaka",
+        "Atsushi Higuchi"
+      ],
+      "title": "Estimation and evaluation of land surface reflectance from a next-generation geostationary meteorological satellite, Himawari-8/9 AHI",
+      "venue": "Journal of Meteorological Society of Japan",
+      "details": "103(1)",
+      "year": 2025,
+      "doi": "10.2151/jmsj.2025-005",
+      "firstAuthor": false
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Junzhi Liu*",
+        "Bin Zhang",
+        "Dawei Xiao",
+        "Min Chen"
+      ],
+      "title": "A web-based tool for watershed delineation considering lakes and reservoirs",
+      "venue": "Environmental Modelling & Software",
+      "details": "183, 106232",
+      "year": 2024,
+      "doi": "10.1016/j.envsoft.2024.106232",
+      "firstAuthor": true
+    },
+    {
+      "authors": [
+        "Zaiyang Ma",
+        "Min Chen*",
+        "Zhong Zheng",
+        "Songshan Yue",
+        "Zhiyi Zhu",
+        "Beichen Zhang",
+        "Jin Wang",
+        "Fengyuan Zhang",
+        "Yongning Wen",
+        "Guonian Lü"
+      ],
+      "title": "Customizable process design for collaborative geographic analysis",
+      "venue": "GIScience & Remote Sensing",
+      "details": "59(1), 914-935",
+      "year": 2022,
+      "doi": "10.1080/15481603.2022.2082751",
+      "firstAuthor": false
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Min Chen*",
+        "Zaiyang Ma",
+        "Zhuo Zhang",
+        "Songshan Yue",
+        "Dawei Xiao",
+        "Zhiyi Zhu",
+        "Yongning Wen",
+        "Guonian Lü"
+      ],
+      "title": "An online participatory system for SWMM-based flood modeling and simulation",
+      "venue": "Environmental Science and Pollution Research",
+      "details": "29(5), 7322-7343",
+      "year": 2022,
+      "doi": "10.1007/s11356-021-16107-3",
+      "firstAuthor": true
+    },
+    {
+      "authors": [
+        "Zaiyang Ma",
+        "Min Chen*",
+        "Songshan Yue",
+        "Beichen Zhang",
+        "Zhiyi Zhu",
+        "Yongning Wen",
+        "Guonian Lü",
+        "Mingyue Lu"
+      ],
+      "title": "Activity-based process construction for participatory geo-analysis",
+      "venue": "GIScience & Remote Sensing",
+      "details": "58(2), 180-198",
+      "year": 2021,
+      "doi": "10.1080/15481603.2020.1868211",
+      "firstAuthor": false
+    },
+    {
+      "authors": [
+        "Zaiyang Ma",
+        "Min Chen*",
+        "Beichen Zhang",
+        "Ming Wang",
+        "Chaoran Shen",
+        "Songshan Yue",
+        "Yongning Wen",
+        "Guonian Lü"
+      ],
+      "title": "A web-based integrated modeling and simulation method for forest growth research",
+      "venue": "Earth and Space Science",
+      "details": "6(11), 2142-2159",
+      "year": 2019,
+      "doi": "10.1029/2019EA000748",
+      "firstAuthor": false
+    }
+  ],
+  "presentations": [
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Atsushi Higuchi",
+        "Wei Yang",
+        "Minseok Kang",
+        "Youngryel Ryu",
+        "Su-Jin Kim",
+        "Shohei Murayama"
+      ],
+      "title": "Advancing Terrestrial Evapotranspiration Monitoring through Diurnal Observations from Himawari-8 Satellite",
+      "type": "Oral",
+      "event": "AGU25 Annual Meeting, New Orleans, USA",
+      "date": "2025-12-17"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Atsushi Higuchi",
+        "Wei Yang",
+        "Minseok Kang",
+        "Youngryel Ryu",
+        "Su-jin Kim",
+        "Shohei Murayama",
+        "Zhi Chen",
+        "JapanFlux-PIs",
+        "ChinaFlux-PIs",
+        "KoFlux-PIs"
+      ],
+      "title": "Estimation and Analysis of Terrestrial Diurnal Evapotranspiration from Continuous Himawari-8 Satellite Observations",
+      "type": "Oral",
+      "event": "AisaFlux Conference 2025, Riau, Indonesia",
+      "date": "2025-10-23"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Atsushi Higuchi",
+        "Minseok Kang",
+        "Youngryel Ryu",
+        "Su-jin Kim",
+        "Shohei Murayama"
+      ],
+      "title": "Detecting evapotranspiration anomalies on a diurnal scale across Asia-Pacific region",
+      "type": "Oral",
+      "event": "AOGS Meeting 2025, Singapore",
+      "date": "2025-07-29"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Atsushi Higuchi",
+        "Minseok Kang",
+        "Youngryel Ryu",
+        "Su-jin Kim",
+        "Shohei Murayama"
+      ],
+      "title": "A Hyper-temporal Monitoring of Terrestrial Evapotranspiration using Himawari-8 Satellite",
+      "type": "Oral",
+      "event": "JpGU Meeting 2025, Chiba, Japan",
+      "date": "2025-05-28"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Minseok Kang",
+        "Youngryel Ryu",
+        "Su-jin Kim",
+        "Shohei Murayama"
+      ],
+      "title": "Estimation of diurnal evapotranspiration over the Asia-Pacific region using Himawari-8 satellite",
+      "type": "Poster",
+      "event": "AGU24 Annual Meeting, Washington, D.C., USA",
+      "date": "2024-12-09"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Minseok Kang",
+        "Youngryel Ryu",
+        "Su-jin Kim",
+        "Shohei Murayama"
+      ],
+      "title": "Capturing diurnal variations in evapotranspiration across the Asia-Pacific region using the Himwari-8 satellite",
+      "type": "Oral",
+      "event": "AsiaFlux Conference 2024, Wuhan, China",
+      "date": "2024-11-01"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Wei Li",
+        "Yuhei Yamamoto",
+        "Wei Yang",
+        "Ram C. Sharma",
+        "Hiroki Yoshioka",
+        "Masayuki Matsuoka",
+        "Tomoaki Miura"
+      ],
+      "title": "Evaluation of Himawari-8/AHI land surface reflectance at mid-latitudes using LEO sensor with off-nadir cameras",
+      "type": "Poster",
+      "event": "AGU23 Annual Meeting, San Francisco, USA",
+      "date": "2023-12-13"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Yuhei Yamamoto",
+        "Wei Li",
+        "Minseok Kang",
+        "Youngryel Ryu",
+        "Su-jin Kim",
+        "Shohei Murayama"
+      ],
+      "title": "Generating hourly continuous evapotranspiration using Himawari-8 geostationary satellite data",
+      "type": "Oral",
+      "event": "AsiaFlux Conference 2023, Jeju, Korea",
+      "date": "2023-11-30"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Wei Li",
+        "Yuhei Yamamoto",
+        "Wei Yang",
+        "Ram C. Sharma",
+        "Hiroki Yoshioka",
+        "Masayuki Matsuoka",
+        "Tomoaki Miura"
+      ],
+      "title": "Evaluation of Himawari-8/AHI surface reflectance using LEO sensors with off-nadir observation mode for terrestrial monitoring applications",
+      "type": "Oral",
+      "event": "JpGU Meeting 2023, Chiba, Japan",
+      "date": "2023-05-24"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Wei Li",
+        "Yuhei Yamamoto",
+        "Wei Yang",
+        "Hiroki Yoshioka",
+        "Masayuki Matsuoka"
+      ],
+      "title": "Evaluation of Himawari-8/AHI surface reflectance products using LEO sensors with frontward-backward observation mode for terrestrial monitoring applications",
+      "type": "Oral",
+      "event": "The iLEAPS–OzFlux Joint Conference 2023, Auckland, New Zealand",
+      "date": "2023-02-03"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Wei Li",
+        "Yuhei Yamamoto",
+        "Wei Yang",
+        "Hiroki Yoshioka",
+        "Masayuki Matsuoka",
+        "Kazuhito Ichii"
+      ],
+      "title": "Evaluation of Himawari-8/AHI surface reflectance using LEO sensors with off-nadir observation mode for terrestrial monitoring applications",
+      "type": "Oral",
+      "event": "RSSJ 2022, Mie, Japan",
+      "date": "2022-11-29"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Kazuhito Ichii",
+        "Wei Li",
+        "Yuhei Yamamoto",
+        "Wei Yang"
+      ],
+      "title": "An inter-comparison of surface reflectance between estimated by Himawari-8/AHI and from MISR surface products for terrestrial monitoring applications",
+      "type": "Oral",
+      "event": "AOGS 2022, online",
+      "date": "2022-08-04"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Min Chen",
+        "Zaiyang Ma"
+      ],
+      "title": "An online participatory system for SWMM-based flood modeling and simulation",
+      "type": "Oral",
+      "event": "1st Workshop of Asia Young Geographers, online",
+      "date": "2021-12-18"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Min Chen",
+        "Zaiyang Ma"
+      ],
+      "title": "Participatory modelling platform for solving complex geographic problems",
+      "type": "Oral",
+      "event": "7th Conference on Virtual Geographic Environments, Fuzhou, China",
+      "date": "2019-11-01"
+    },
+    {
+      "authors": [
+        "Beichen Zhang",
+        "Min Chen",
+        "Zaiyang Ma",
+        "Yuchen Lu"
+      ],
+      "title": "A Participatory Modeling Platform: Solving Complex Geographic Problems Through Collaboration",
+      "type": "Oral",
+      "event": "1st Regional Conference on Environmental Modeling and Software (Asian Region), Nanjing, China",
+      "date": "2019-05-20"
+    }
+  ],
+  "theses": [
+    {
+      "degree": {
+        "en": "PhD's Thesis",
+        "zh": "博士学位论文",
+        "ja": "博士論文"
+      },
+      "title": {
+        "en": "A Hyper-temporal Monitoring of Terrestrial Evapotranspiration using a third generation Geostationary Satellite, Himawari-8 (2025)",
+        "zh": "《A Hyper-temporal Monitoring of Terrestrial Evapotranspiration using a third generation Geostationary Satellite, Himawari-8》 (2025)",
+        "ja": "「第三世代静止地球観測衛星ひまわり 8 号を用いた陸域蒸発蒸散量の高時間分解能モニタリング」(2025)"
+      }
+    },
+    {
+      "degree": {
+        "en": "Master's Thesis",
+        "zh": "硕士学位论文",
+        "ja": "修士論文"
+      },
+      "title": {
+        "en": "Research on the Construction and Servitization Method of Basin Confluence Network Considering Lakes/Reservoirs (2021)",
+        "zh": "《考虑湖泊/水库的流域汇流网络构建及其服务化方法研究》 (2021)",
+        "ja": "「湖/ダムを考慮した流域合流ネットワークの構築とサービス化方法に関する研究」(2021)"
+      }
+    },
+    {
+      "degree": {
+        "en": "Bachelor's Thesis",
+        "zh": "本科毕业设计",
+        "ja": "本科卒業の設計"
+      },
+      "title": {
+        "en": "Design and Implementation of Meteorological Information Display System for Airline Based on 3D GIS (2018)",
+        "zh": "《基于三维GIS的航线气象信息显示系统设计与实现》 (2018)",
+        "ja": "「3DGISに基づく航路気象情報可視化システムの設計と開発」(2018)"
+      }
+    }
+  ]
+}

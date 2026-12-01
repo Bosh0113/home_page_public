@@ -1,253 +1,307 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import { l, t, langPaths, type Lang } from '../../i18n';
+import EarthDisk from '../../components/EarthDisk.astro';
+import PubItem from '../../components/PubItem.astro';
+import { l, t, langPaths, pageUrl, type Lang } from '../../i18n';
 import { image } from '../../images';
 import profile from '../../data/profile.json';
+import pubs from '../../data/publications.json';
+import honors from '../../data/honors.json';
 
 export const getStaticPaths = langPaths;
 const { lang } = Astro.props as { lang: Lang };
 const ui = t(lang);
 const current = profile.employment[0];
+const selected = pubs.journal.filter((p) => p.firstAuthor).slice(0, 3);
 
-type Inst = { name: Record<Lang, string>; url: Record<Lang, string>; icon?: string; notes?: Record<Lang, string[]> };
-const icon = (i: Inst) => (i.icon ? image(`icon/${i.icon}.png`) : undefined);
+const dateLabel = (d: string) => {
+  const [y, m] = d.split('-').map(Number);
+  return new Intl.DateTimeFormat(lang === 'zh' ? 'zh-CN' : lang, { year: 'numeric', month: 'short' }).format(new Date(y, m - 1));
+};
 ---
 
 <Base lang={lang} page="">
   <section class="hero">
-    <Image src={image('personal/zbc.jpg')} alt={l(profile.name, lang)!} width={360} class="photo" loading="eager" />
-    <div>
-      <h1>{l(profile.name, lang)}</h1>
-      <p class="role">{l(current.role, lang)}</p>
-      <dl class="facts">
-        <dt>{ui.contact}</dt>
-        <dd>{profile.email}</dd>
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <Image src={image('personal/zbc.jpg')} alt={l(profile.name, lang)!} width={300} class="avatar" loading="eager" />
+        <h1>{l(profile.name, lang)}</h1>
+        <p class="role">{l(current.role, lang)}</p>
+        <p class="summary">{l(profile.summary, lang)}</p>
+        <ul class="plain keywords" aria-label={ui.researchInterests}>
+          {l(profile.keywords, lang)!.map((k) => <li>{k}</li>)}
+        </ul>
+        <p class="contact">
+          <span class="muted">{ui.contact}:</span>{' '}{profile.email}
+        </p>
+        <ul class="plain links">
+          {
+            profile.links.map((x) => (
+              <li>
+                <a class="btn" href={x.url} target="_blank" rel="noopener">
+                  {x.name}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="hero-art">
+        <EarthDisk caption={ui.geoCaption} />
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="two-col">
+      <section>
+        <h2>{ui.news}</h2>
+        <ul class="plain news">
+          {
+            profile.news.map((n) => (
+              <li>
+                <span class="year">{dateLabel(n.date)}</span>
+                <span>{l(n.text, lang)}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+
+      <section>
+        <h2>{ui.honors}</h2>
+        <ul class="plain honors">
+          {
+            honors.map((h) => (
+              <li>
+                <span class="year">{h.year}</span>
+                <span set:html={l(h.title, lang)} />
+              </li>
+            ))
+          }
+        </ul>
+      </section>
+    </div>
+
+    <section>
+      <h2>{ui.journal}</h2>
+      <ul class="plain">
+        {selected.map((p) => <PubItem pub={p} />)}
+      </ul>
+      <p><a href={pageUrl(lang, 'publications')}>{ui.viewAll}</a></p>
+    </section>
+
+    <div class="two-col">
+      <section>
+        <h2>{ui.employment}</h2>
+        <ol class="plain timeline">
+          {
+            profile.employment.map((e) => (
+              <li>
+                <span class="year">{l(e.period, lang)}</span>
+                <span>{l(e.role, lang)}</span>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+
+      <section>
+        <h2>{ui.education}</h2>
+        <ol class="plain timeline">
+          {
+            profile.education.map((e) => (
+              <li>
+                <span class="year">{l(e.period, lang)}</span>
+                <span>
+                  <strong>{l(e.degree, lang)}</strong>
+                  <br />
+                  <a href={l(e.university.url, lang)} target="_blank" rel="noopener">
+                    {l(e.university.name, lang)}
+                  </a>
+                  <span class="muted"> · {l(e.major, lang)}</span>
+                </span>
+              </li>
+            ))
+          }
+        </ol>
+      </section>
+    </div>
+
+    <section>
+      <h2>{ui.about}</h2>
+      <dl class="about">
+        <dt>{ui.skills}</dt>
+        <dd>
+          <ul class="plain skills">
+            {
+              profile.skills.main.items.map((s) => (
+                <li>
+                  <span class="muted">{l(s.label, lang)}</span> {s.value}
+                </li>
+              ))
+            }
+          </ul>
+        </dd>
+        <dt>{ui.hobbies}</dt>
+        <dd>{l(profile.hobbies, lang)}</dd>
         <dt>{ui.address}</dt>
         <dd>{l(profile.address, lang)}</dd>
       </dl>
-      <ul class="plain links" aria-label={ui.links}>
-        {
-          profile.links.map((x) => (
-            <li>
-              <a href={x.url} target="_blank" rel="noopener">
-                {x.name}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <h2>{ui.employment}</h2>
-    <ul class="plain timeline">
-      {
-        profile.employment.map((e) => (
-          <li>
-            <span class="year">{l(e.period, lang)}</span>
-            <span>{l(e.role, lang)}</span>
-          </li>
-        ))
-      }
-    </ul>
-  </section>
-
-  <section>
-    <h2>{ui.education}</h2>
-    <div class="stack">
-      {
-        profile.education.map((e) => {
-          const uni = e.university as Inst;
-          return (
-            <article class="card edu">
-              <header>
-                <h3>{l(e.degree, lang)}</h3>
-                <span class="year">{l(e.period, lang)}</span>
-              </header>
-              <dl class="facts">
-                <dt>{ui.university}</dt>
-                <dd>
-                  {icon(uni) && <Image src={icon(uni)!} alt="" width={18} height={18} class="icon" />}
-                  <a href={l(uni.url, lang)} target="_blank" rel="noopener">{l(uni.name, lang)}</a>
-                  {uni.notes && <span class="notes">{l(uni.notes, lang)!.join(' · ')}</span>}
-                </dd>
-                <dt>{ui.school}</dt>
-                <dd>
-                  {icon(e.school as Inst) && <Image src={icon(e.school as Inst)!} alt="" width={18} height={18} class="icon" />}
-                  <a href={l(e.school.url, lang)} target="_blank" rel="noopener">{l(e.school.name, lang)}</a>
-                </dd>
-                <dt>{ui.major}</dt>
-                <dd>
-                  {l(e.major, lang)}
-                  {'majorNotes' in e && e.majorNotes && <span class="notes">{l(e.majorNotes, lang)!.join(' · ')}</span>}
-                </dd>
-                {'labs' in e && e.labs && (
-                  <>
-                    <dt>{ui.lab}</dt>
-                    <dd>
-                      {(e.labs as Inst[]).map((lab, i) => (
-                        <>
-                          {i > 0 && ' / '}
-                          {icon(lab) && <Image src={icon(lab)!} alt="" width={18} height={18} class="icon" />}
-                          <a href={l(lab.url, lang)} target="_blank" rel="noopener">{l(lab.name, lang)}</a>
-                        </>
-                      ))}
-                    </dd>
-                  </>
-                )}
-                {'field' in e && e.field && (
-                  <>
-                    <dt>{ui.field}</dt>
-                    <dd>{l(e.field, lang)}</dd>
-                  </>
-                )}
-                {'courses' in e && e.courses && (
-                  <>
-                    <dt>{ui.courses}</dt>
-                    <dd>{l(e.courses, lang)}</dd>
-                  </>
-                )}
-              </dl>
-            </article>
-          );
-        })
-      }
-    </div>
-  </section>
-
-  <section>
-    <h2>{ui.skills}</h2>
-    <div class="skills">
-      {
-        [profile.skills.main, profile.skills.other].map((group) => (
-          <div class="card">
-            <h3>{l(group.title, lang)}</h3>
-            <dl class="facts">
-              {group.items.map((s) => (
-                <>
-                  <dt>{l(s.label, lang)}</dt>
-                  <dd>{s.value}</dd>
-                </>
-              ))}
-            </dl>
-          </div>
-        ))
-      }
-    </div>
-  </section>
-
-  <section>
-    <h2>{ui.hobbies}</h2>
-    <p>{l(profile.hobbies, lang)}</p>
-  </section>
+    </section>
+  </div>
 </Base>
 
 <style>
   .hero {
-    display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 28px;
-    align-items: start;
+    margin-top: 0;
+    background:
+      radial-gradient(ellipse at 85% 40%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 60%),
+      var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
   }
-  .photo {
-    width: 180px;
-    height: auto;
-    border-radius: var(--radius);
-    border: 1px solid var(--border);
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 40px;
+    align-items: center;
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+  .avatar {
+    width: 136px;
+    height: 136px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-radius: 50%;
+    border: 3px solid var(--surface);
+    box-shadow: 0 0 0 1px var(--border);
   }
   h1 {
-    margin: 0;
-    font-size: 2rem;
+    font-family: var(--serif);
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin: 14px 0 0;
+    letter-spacing: -0.01em;
   }
   .role {
-    margin: 4px 0 16px;
+    margin: 2px 0 16px;
     color: var(--muted);
-    font-size: 1.05rem;
+    font-size: 1.02rem;
   }
-  .facts {
-    display: grid;
-    grid-template-columns: max-content 1fr;
-    gap: 6px 16px;
-    margin: 0;
+  .summary {
+    font-size: 1.08rem;
+    max-width: 60ch;
+    margin: 0 0 16px;
   }
-  .facts dt {
-    color: var(--muted);
-    font-size: 0.92rem;
+  .keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 16px;
   }
-  .facts dd {
-    margin: 0;
-    min-width: 0;
+  .keywords li {
+    font-size: 0.82rem;
+    padding: 2px 10px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--accent-2);
+    font-weight: 500;
+  }
+  .contact {
+    margin: 0 0 12px;
+    font-size: 0.95rem;
   }
   .links {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px;
-    margin-top: 16px;
+    gap: 6px;
   }
-  .links a {
-    display: inline-block;
-    padding: 3px 12px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--surface);
-    text-decoration: none;
-    font-size: 0.9rem;
+  .hero-art {
+    max-width: 300px;
   }
-  .links a:hover {
-    background: var(--accent-soft);
+
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 40px;
+  }
+  .news li,
+  .honors li {
+    display: grid;
+    grid-template-columns: 7.5em 1fr;
+    gap: 12px;
+    padding: 6px 0;
+    font-size: 0.95rem;
   }
   .timeline li {
     display: grid;
-    grid-template-columns: 13em 1fr;
-    gap: 16px;
-    padding: 6px 0;
+    padding: 0 0 14px 18px;
+    border-left: 2px solid var(--border);
+    position: relative;
+    font-size: 0.95rem;
   }
-  .edu header {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 4px 16px;
-    margin-bottom: 10px;
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--surface);
+    border: 2px solid var(--accent);
   }
-  .icon {
-    width: 18px;
-    height: 18px;
-    vertical-align: -3px;
-    margin-right: 4px;
+  .timeline .year {
+    font-size: 0.85rem;
   }
-  .notes {
-    display: block;
-    color: var(--muted);
-    font-size: 0.88rem;
-  }
-  .skills {
+  .about {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 12px;
+    grid-template-columns: max-content 1fr;
+    gap: 10px 24px;
+    margin: 0;
   }
-  .skills h3 {
-    margin-bottom: 10px;
+  .about dt {
+    color: var(--muted);
+    font-size: 0.92rem;
   }
-  @media (max-width: 640px) {
-    .hero {
+  .about dd {
+    margin: 0;
+  }
+  .skills li {
+    font-size: 0.95rem;
+  }
+
+  @media (max-width: 760px) {
+    .hero-inner {
       grid-template-columns: 1fr;
-      gap: 16px;
+      padding-top: 28px;
+      padding-bottom: 32px;
     }
-    .photo {
-      width: 140px;
+    .hero-art {
+      max-width: 260px;
+      margin: 0 auto;
     }
-    .facts {
+    h1 {
+      font-size: 2rem;
+    }
+    .two-col {
+      grid-template-columns: 1fr;
+    }
+    .news li,
+    .honors li {
       grid-template-columns: 1fr;
       gap: 0;
     }
-    .facts dd {
-      margin-bottom: 8px;
-    }
-    .timeline li {
+    .about {
       grid-template-columns: 1fr;
-      gap: 0;
+      gap: 2px;
+    }
+    .about dd {
+      margin-bottom: 12px;
     }
   }
 </style>

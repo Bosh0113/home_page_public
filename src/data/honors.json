@@ -1,0 +1,67 @@
+[
+  {
+    "type": {
+      "en": "Honor Award",
+      "zh": "荣誉获奖",
+      "ja": "表彰状"
+    },
+    "title": {
+      "en": "Dean's Award of Graduate School of Science and Engineering",
+      "zh": "千叶大学融合理工学府院长奖",
+      "ja": "千葉大学融合理工学府長賞"
+    },
+    "year": "2025"
+  },
+  {
+    "type": {
+      "en": "Research Scholarship",
+      "zh": "研究奖励金",
+      "ja": "研究奨励金"
+    },
+    "title": {
+      "en": "Grants-in-Aid for Scientific Research for JSPS Research Fellow (DC2)",
+      "zh": "日本学术振兴会特别研究员补助金（DC2）",
+      "ja": "日本学術振興会特別研究員研究奨励金-DC2"
+    },
+    "year": "2022"
+  },
+  {
+    "type": {
+      "en": "Scholarship",
+      "zh": "奖学金",
+      "ja": "学生奨励賞"
+    },
+    "title": {
+      "en": "Japan Student Services Organization (JASSO)",
+      "zh": "日本学生支援机构（JASSO）",
+      "ja": "独立行政法人日本学生支援機構（JASSO）"
+    },
+    "year": "2021"
+  },
+  {
+    "type": {
+      "en": "Honorary Title",
+      "zh": "荣誉称号",
+      "ja": "栄誉称号"
+    },
+    "title": {
+      "en": "Advanced individual in scientific and technological activities",
+      "zh": "科技活动先进个人",
+      "ja": "科学技術活動の先進的な個人"
+    },
+    "year": "2019 - 2020"
+  },
+  {
+    "type": {
+      "en": "Language Certificate",
+      "zh": "语言能力证书",
+      "ja": "語言能力証明書"
+    },
+    "title": {
+      "en": "<span>Japanese-Language Proficiency Certificate (N1)</span>",
+      "zh": "日本语能力认定证明书（N1）",
+      "ja": "日本語能力認定書（N1）"
+    },
+    "year": "2025"
+  }
+]

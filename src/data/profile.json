@@ -12,6 +12,10 @@
   },
   "links": [
     {
+      "name": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=cvbyhZ8AAAAJ"
+    },
+    {
       "name": "ORCiD",
       "url": "https://orcid.org/0000-0001-9378-0250"
     },
@@ -454,5 +458,78 @@
     "en": "Photography, Swimming, Cycling, J-Pop, Cucurbit flute",
     "zh": "摄影，游泳，骑行，J-Pop，葫芦丝",
     "ja": "撮影、水泳、サイクリング、J-Pop、ひょうたん笛"
-  }
+  },
+  "summary": {
+    "en": "I study the land surface from geostationary orbit. Using next-generation geostationary satellites such as Himawari-8/9, I monitor terrestrial evapotranspiration, surface reflectance and vegetation dynamics across the Asia–Pacific region every 10 minutes — capturing diurnal changes that once-a-day polar-orbiting observations miss.",
+    "zh": "我从静止轨道观测陆地表面。利用 Himawari-8/9 等新一代静止气象卫星，以约 10 分钟的时间分辨率监测亚太地区的陆面蒸散发、地表反射率和植被动态，捕捉每天仅过境一次的极轨卫星难以发现的日内变化。",
+    "ja": "静止軌道から陸面を観測しています。ひまわり8/9号などの新世代静止気象衛星を用いて、アジア・オセアニア域の蒸発散・地表面反射率・植生動態を約10分間隔でモニタリングし、1日1回観測の極軌道衛星では捉えにくい日内変化の把握を目指しています。"
+  },
+  "keywords": {
+    "en": [
+      "Geostationary satellite remote sensing",
+      "Evapotranspiration",
+      "Land surface reflectance",
+      "Himawari-8/9 AHI",
+      "Diurnal terrestrial monitoring",
+      "AI for Earth observation"
+    ],
+    "zh": [
+      "静止卫星遥感",
+      "蒸散发",
+      "地表反射率",
+      "Himawari-8/9 AHI",
+      "陆面日内监测",
+      "AI 地球观测"
+    ],
+    "ja": [
+      "静止衛星リモートセンシング",
+      "蒸発散",
+      "地表面反射率",
+      "ひまわり8/9号 AHI",
+      "陸面の日内モニタリング",
+      "AI による地球観測"
+    ]
+  },
+  "news": [
+    {
+      "date": "2026-06",
+      "text": {
+        "en": "Started a new project as PI: physics-constrained, observation-fused AI for diurnal carbon–water cycles.",
+        "zh": "作为负责人启动新项目：基于物理约束与观测融合的 AI，解析陆地碳水循环的日内动态。",
+        "ja": "代表者として新プロジェクト開始：物理制約・観測融合 AI による陸域炭素・水循環の日内動態解析。"
+      }
+    },
+    {
+      "date": "2025-12",
+      "text": {
+        "en": "Oral presentation at AGU25 Annual Meeting, New Orleans.",
+        "zh": "在 AGU25 年会（新奥尔良）作口头报告。",
+        "ja": "AGU25 年次大会（ニューオーリンズ）で口頭発表。"
+      }
+    },
+    {
+      "date": "2025-10",
+      "text": {
+        "en": "Oral presentation at AsiaFlux Conference 2025, Riau, Indonesia.",
+        "zh": "在 AsiaFlux 2025（印度尼西亚廖内）作口头报告。",
+        "ja": "AsiaFlux 2025（インドネシア・リアウ）で口頭発表。"
+      }
+    },
+    {
+      "date": "2025-04",
+      "text": {
+        "en": "Joined CEReS, Chiba University as a Research Fellow.",
+        "zh": "入职千叶大学环境遥感研究中心（CEReS），任特任研究员。",
+        "ja": "千葉大学環境リモートセンシング研究センター（CEReS）特任研究員に着任。"
+      }
+    },
+    {
+      "date": "2025-03",
+      "text": {
+        "en": "Received PhD (Engineering) from Chiba University, with the Graduate School Dean's Award.",
+        "zh": "获千叶大学博士（工学）学位，并获融合理工学府院长奖。",
+        "ja": "千葉大学より博士（工学）を取得、融合理工学府長賞を受賞。"
+      }
+    }
+  ]
 }

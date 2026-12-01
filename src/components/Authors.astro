@@ -1,0 +1,18 @@
+---
+interface Props {
+  authors: string[];
+}
+const ME = 'Beichen Zhang';
+const { authors } = Astro.props;
+---
+
+<span class="authors">
+  {
+    authors.map((a, i) => (
+      <>
+        {i > 0 && ', '}
+        {a.replace('*', '') === ME ? <span class="me">{a}</span> : a}
+      </>
+    ))
+  }
+</span>

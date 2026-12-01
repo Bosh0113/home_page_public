@@ -37,7 +37,7 @@ export function url(path = ''): string {
   return `${base}/${clean}`;
 }
 
-export type Page = '' | 'research' | 'achievements' | 'activities';
+export type Page = '' | 'research' | 'publications' | 'activities';
 
 export function pageUrl(lang: Lang, page: Page): string {
   const prefix = lang === defaultLang ? '' : `${lang}/`;

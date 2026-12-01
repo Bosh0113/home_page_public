@@ -1,0 +1,250 @@
+---
+// One day over the Asia–Pacific as seen by Himawari-8/9 from 140.7°E.
+//  - Land/sea: Natural Earth coastlines (public domain, via world-atlas), drawn at build
+//    time in an orthographic projection centred on the sub-satellite point (0°, 140.7°E).
+//  - Sunlight and clouds: a small canvas re-renders one "image" every 10 simulated minutes.
+//    The day/night terminator uses the real solar geometry (today's declination), and a
+//    procedural cloud field drifts westward in the tropics and eastward in mid-latitudes.
+import { geoOrthographic, geoPath, geoGraticule10 } from 'd3-geo';
+import { feature } from 'topojson-client';
+import landTopo from 'world-atlas/land-110m.json';
+
+interface Props {
+  caption?: string;
+}
+const { caption } = Astro.props;
+
+const CX = 170;
+const CY = 190;
+const R = 112;
+const SUB_LON = 140.7;
+// Satellite drawn in the equatorial plane to the right of the disk, with tangent lines to the limb.
+const SAT_X = 316;
+const dist = SAT_X - CX;
+const tanX = CX + (R * R) / dist;
+const tanY = (R * Math.sqrt(dist * dist - R * R)) / dist;
+
+const projection = geoOrthographic().rotate([-SUB_LON, 0]).scale(R).translate([CX, CY]).clipAngle(90).precision(0.3);
+const path = geoPath(projection).digits(1);
+// @ts-ignore - topojson typing for the bundled JSON
+const landD = path(feature(landTopo, landTopo.objects.land)) ?? '';
+const gratD = path(geoGraticule10()) ?? '';
+---
+
+<figure class="geo" data-sublon={SUB_LON}>
+  <svg viewBox="0 0 340 340" role="img" aria-label={caption ?? 'One day seen from Himawari'}>
+    <defs>
+      <radialGradient id="geo-ocean" cx="45%" cy="42%" r="70%">
+        <stop offset="0%" stop-color="#2f78a8" />
+        <stop offset="65%" stop-color="#164a72" />
+        <stop offset="100%" stop-color="#0a2740" />
+      </radialGradient>
+      <radialGradient id="geo-limb" r="50%">
+        <stop offset="86%" stop-color="#000" stop-opacity="0" />
+        <stop offset="100%" stop-color="#000" stop-opacity="0.4" />
+      </radialGradient>
+      <radialGradient id="geo-glow" r="50%">
+        <stop offset="82%" stop-color="#7cc4ff" stop-opacity="0.35" />
+        <stop offset="100%" stop-color="#7cc4ff" stop-opacity="0" />
+      </radialGradient>
+      <clipPath id="geo-clip"><circle cx={CX} cy={CY} r={R} /></clipPath>
+    </defs>
+
+    <!-- lines of sight from the satellite to the Earth's limb (drawn behind the disk) -->
+    <g stroke="currentColor" stroke-opacity="0.25" stroke-dasharray="3 4" fill="none">
+      <line x1={SAT_X} y1={CY} x2={tanX} y2={CY - tanY} />
+      <line x1={SAT_X} y1={CY} x2={tanX} y2={CY + tanY} />
+    </g>
+
+    <circle cx={CX} cy={CY} r={R + 22} fill="url(#geo-glow)" />
+    <circle cx={CX} cy={CY} r={R} fill="url(#geo-ocean)" />
+
+    <g clip-path="url(#geo-clip)">
+      <path d={landD} fill="#6a9f5e" stroke="#a9cf98" stroke-width="0.3" stroke-opacity="0.6" />
+      <foreignObject x={CX - R} y={CY - R} width={2 * R} height={2 * R}>
+        <canvas class="geo-sky" width="224" height="224"></canvas>
+      </foreignObject>
+      <path d={gratD} fill="none" stroke="#fff" stroke-opacity="0.1" stroke-width="0.5" />
+    </g>
+    <circle cx={CX} cy={CY} r={R} fill="url(#geo-limb)" />
+
+    <!-- equatorial plane: the satellite sits over the equator at 140.7°E -->
+    <line x1={CX + R} y1={CY} x2={SAT_X - 8} y2={CY} stroke="#e0b25a" stroke-opacity="0.7" stroke-dasharray="2 3" />
+
+    <!-- the satellite: solar panels extend north–south, sensor faces the Earth -->
+    <g transform={`translate(${SAT_X} ${CY})`}>
+      <rect x="-1.5" y="-26" width="3" height="52" fill="currentColor" fill-opacity="0.5" />
+      <rect x="-5" y="-25" width="10" height="16" fill="#e0b25a" />
+      <rect x="-5" y="9" width="10" height="16" fill="#e0b25a" />
+      <rect x="-6" y="-6" width="12" height="12" rx="2" fill="currentColor" />
+      <circle cx="-7" cy="0" r="2.6" fill="#9fe3ff" />
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="currentColor">
+      <rect x="8" y="12" width="150" height="24" rx="6" fill="currentColor" fill-opacity="0.08" />
+      <text x="16" y="28" data-geo-clock>00:00 UTC</text>
+      <text x="96" y="28" data-geo-sun fill-opacity="0.75">☀</text>
+    </g>
+  </svg>
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>
+
+<script>
+  const STEP_MS = 300; // one 10-minute image every 0.3 s → one day in ~43 s
+  const DEG = Math.PI / 180;
+
+  // Seeded value noise on a lon/lat grid that wraps in longitude.
+  function makeNoise(w: number, h: number, seed: number) {
+    let s = seed;
+    const rnd = () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296);
+    const grid = new Float32Array(w * h).map(rnd);
+    const at = (x: number, y: number) => grid[(((y % h) + h) % h) * w + (((x % w) + w) % w)];
+    return (u: number, v: number) => {
+      const x = u * w, y = v * h;
+      const x0 = Math.floor(x), y0 = Math.floor(y);
+      const fx = x - x0, fy = y - y0;
+      const sx = fx * fx * (3 - 2 * fx), sy = fy * fy * (3 - 2 * fy);
+      const a = at(x0, y0), b = at(x0 + 1, y0), c = at(x0, y0 + 1), d = at(x0 + 1, y0 + 1);
+      return a + (b - a) * sx + (c - a) * sy + (a - b - c + d) * sx * sy;
+    };
+  }
+  const octaves = [makeNoise(12, 6, 7), makeNoise(24, 12, 19), makeNoise(48, 24, 31), makeNoise(96, 48, 47)];
+  const cloudNoise = (lon: number, lat: number) => {
+    const u = (((lon / 360) % 1) + 1) % 1;
+    const v = (lat + 90) / 180;
+    return octaves[0](u, v) * 0.5 + octaves[1](u, v) * 0.27 + octaves[2](u, v) * 0.15 + octaves[3](u, v) * 0.08;
+  };
+  // Where clouds are likely: the ITCZ near 5°N and the mid-latitude storm tracks.
+  const cloudiness = (lat: number) => 0.32 + 0.22 * Math.exp(-(((lat - 6) / 9) ** 2)) + 0.2 * Math.exp(-(((Math.abs(lat) - 48) / 12) ** 2)) - 0.12 * Math.exp(-(((Math.abs(lat) - 25) / 8) ** 2));
+  // Trade easterlies near the equator, westerlies in mid-latitudes (degrees of longitude per hour).
+  const windLon = (lat: number) => {
+    const a = Math.abs(lat);
+    return a < 28 ? -0.6 : a < 34 ? 0 : 1.2;
+  };
+
+  function declination(date: Date) {
+    const start = Date.UTC(date.getUTCFullYear(), 0, 0);
+    const doy = (date.getTime() - start) / 86400000;
+    return -23.44 * Math.cos(((2 * Math.PI) / 365) * (doy + 10));
+  }
+
+  document.querySelectorAll<HTMLElement>('.geo[data-sublon]').forEach((fig) => {
+    const canvas = fig.querySelector<HTMLCanvasElement>('canvas.geo-sky');
+    const clock = fig.querySelector<SVGTextElement>('[data-geo-clock]');
+    const sunLabel = fig.querySelector<SVGTextElement>('[data-geo-sun]');
+    const ctx = canvas?.getContext('2d');
+    if (!canvas || !ctx || !clock) return;
+    const lon0 = Number(fig.dataset.sublon);
+    const N = canvas.width;
+    const img = ctx.createImageData(N, N);
+    const decl = declination(new Date()) * DEG;
+
+    // Precompute lon/lat for every pixel of the disk.
+    const lons = new Float32Array(N * N);
+    const lats = new Float32Array(N * N);
+    const inside = new Uint8Array(N * N);
+    for (let j = 0; j < N; j++) {
+      for (let i = 0; i < N; i++) {
+        const x = (i + 0.5) / (N / 2) - 1;
+        const y = 1 - (j + 0.5) / (N / 2);
+        const r2 = x * x + y * y;
+        const k = j * N + i;
+        if (r2 > 1) continue;
+        inside[k] = 1;
+        const z = Math.sqrt(1 - r2);
+        lats[k] = Math.asin(y) / DEG;
+        lons[k] = lon0 + Math.atan2(x, z) / DEG;
+      }
+    }
+
+    const render = (minutes: number) => {
+      const hours = minutes / 60;
+      const sunLon = (12 - hours) * 15; // subsolar longitude
+      const d = img.data;
+      for (let k = 0; k < N * N; k++) {
+        const p = k * 4;
+        if (!inside[k]) {
+          d[p + 3] = 0;
+          continue;
+        }
+        const lat = lats[k];
+        const lon = lons[k];
+        const latR = lat * DEG;
+        const cosZ = Math.sin(latR) * Math.sin(decl) + Math.cos(latR) * Math.cos(decl) * Math.cos((lon - sunLon) * DEG);
+        const day = Math.min(1, Math.max(0, (cosZ + 0.08) / 0.2));
+        const twilight = Math.max(0, 1 - Math.abs(cosZ) / 0.09);
+
+        const c = cloudNoise(lon - windLon(lat) * hours, lat + 0.15 * hours * Math.sin(lon * DEG));
+        const cloud = Math.min(1, Math.max(0, (c - (1 - cloudiness(lat)) + 0.08) / 0.16));
+
+        // Clouds: bright by day, faint grey at night; night side darkened; warm tint at the terminator.
+        const cloudA = cloud * (0.25 + 0.65 * day);
+        const nightA = (1 - day) * 0.72;
+        const a = 1 - (1 - cloudA) * (1 - nightA);
+        if (a < 0.003) {
+          d[p + 3] = 0;
+          continue;
+        }
+        const cr = 245, cg = 248, cb = 252;
+        const nr = 3, ng = 9, nb = 20;
+        let r = (cloudA * cr * (1 - nightA) + nightA * nr) / a;
+        let g = (cloudA * cg * (1 - nightA) + nightA * ng) / a;
+        let b = (cloudA * cb * (1 - nightA) + nightA * nb) / a;
+        r += twilight * 60;
+        g += twilight * 18;
+        b -= twilight * 25;
+        d[p] = r;
+        d[p + 1] = g;
+        d[p + 2] = b;
+        d[p + 3] = Math.min(255, (a + twilight * 0.12) * 255);
+      }
+      ctx.putImageData(img, 0, 0);
+
+      const hh = String(Math.floor(minutes / 60)).padStart(2, '0');
+      const mm = String(minutes % 60).padStart(2, '0');
+      clock.textContent = `${hh}:${mm} UTC`;
+      if (sunLabel) {
+        // Sun symbol shows whether the sub-satellite point is in daylight.
+        const cosC = Math.cos(decl) * Math.cos((lon0 - sunLon) * DEG);
+        sunLabel.textContent = cosC > 0 ? '☀' : '☾';
+      }
+    };
+
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let step = 6 * 3; // start at 03:00 UTC, midday over Japan and Australia
+    render(step * 10);
+    if (reduce) return;
+
+    let visible = true;
+    new IntersectionObserver(([e]) => (visible = e.isIntersecting)).observe(fig);
+    setInterval(() => {
+      if (!visible || document.hidden) return;
+      step = (step + 1) % 144;
+      render(step * 10);
+    }, STEP_MS);
+  });
+</script>
+
+<style>
+  .geo {
+    margin: 0;
+    color: var(--accent);
+  }
+  svg {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+  }
+  .geo-sky {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  figcaption {
+    font-size: 0.8rem;
+    color: var(--muted);
+    text-align: center;
+    margin-top: 6px;
+    line-height: 1.4;
+  }
+</style>

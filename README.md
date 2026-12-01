@@ -8,13 +8,14 @@
 
 | 文件 | 内容 |
 | --- | --- |
-| `profile.json` | 首页：职位、联系方式、链接、工作经历、教育背景、技能、爱好 |
-| `research.json` | 当前研究、论文（`publications`，新的加在最前面）、学会发表、项目、学位论文 |
-| `achievements.json` | 获奖、证书 |
-| `activities.json` | 学术活动（`"show": false` 可隐藏某条）、志愿/社团/体育等 |
+| `profile.json` | 首页：研究简介 `summary`、关键词 `keywords`、近期动态 `news`（新的加在最前面）、工作和教育经历、技能、爱好 |
+| `publications.json` | 投稿中、期刊论文 `journal`（新的加在最前面；`firstAuthor` 控制首页精选和筛选）、学会发表、学位论文 |
+| `research.json` | 当前研究、研究项目 |
+| `honors.json` | 首页展示的主要荣誉 |
+| `activities.json` | 学术活动（`"show": false` 可隐藏某条） |
 | `ui.json` | 导航和各栏目标题 |
 
-论文和学会发表只有一份（英文），三种语言共用。
+论文和学会发表只有一份（英文），三种语言共用；BibTeX 由字段自动生成。
 
 ## 图片
 

@@ -1,0 +1,142 @@
+---
+import Authors from './Authors.astro';
+
+interface Props {
+  pub: {
+    authors: string[];
+    title: string;
+    venue?: string;
+    details?: string;
+    year?: number;
+    doi?: string;
+    firstAuthor: boolean;
+  };
+  citeLabel?: string;
+  copyLabel?: string;
+  copiedLabel?: string;
+  status?: string;
+}
+const { pub, citeLabel, copyLabel = 'Copy', copiedLabel = 'Copied', status } = Astro.props;
+
+const bibAuthors = pub.authors.map((a) => {
+  const n = a.replace('*', '').trim().split(/\s+/);
+  const last = n.pop();
+  return `${last}, ${n.join(' ')}`;
+});
+const key = `${(pub.authors[0] ?? '').replace('*', '').split(/\s+/).pop()?.toLowerCase()}${pub.year ?? ''}${pub.title.split(/\s+/)[0].toLowerCase().replace(/\W/g, '')}`;
+const vol = pub.details?.match(/^(\d+)/)?.[1];
+const num = pub.details?.match(/^\d+\((\d+)\)/)?.[1];
+const pages = pub.details?.split(/,\s*/)[1];
+const bibtex = [
+  `@article{${key},`,
+  `  author  = {${bibAuthors.join(' and ')}},`,
+  `  title   = {${pub.title}},`,
+  pub.venue && `  journal = {${pub.venue}},`,
+  pub.year && `  year    = {${pub.year}},`,
+  vol && `  volume  = {${vol}},`,
+  num && `  number  = {${num}},`,
+  pages && `  pages   = {${pages}},`,
+  pub.doi && `  doi     = {${pub.doi}},`,
+  `}`,
+]
+  .filter(Boolean)
+  .join('\n');
+---
+
+<li class="pub" data-first={pub.firstAuthor ? 'true' : 'false'}>
+  <p class="pub-title">{pub.title}</p>
+  <p class="pub-authors"><Authors authors={pub.authors} /></p>
+  <p class="pub-venue">
+    {pub.venue && <em>{pub.venue}</em>}
+    {pub.details && <>, {pub.details}</>}
+    {pub.year && <span class="year"> · {pub.year}</span>}
+    {status && <span class="tag">{status}</span>}
+  </p>
+  {
+    (pub.doi || citeLabel) && (
+      <div class="pub-actions">
+        {pub.doi && (
+          <a class="btn" href={`https://doi.org/${pub.doi}`} target="_blank" rel="noopener">
+            DOI
+          </a>
+        )}
+        {citeLabel && pub.venue && (
+          <details class="bib">
+            <summary class="btn">{citeLabel}</summary>
+            <pre>{bibtex}</pre>
+            <button type="button" class="btn copy" data-copy={bibtex} data-done={copiedLabel}>
+              {copyLabel}
+            </button>
+          </details>
+        )}
+      </div>
+    )
+  }
+</li>
+
+<style>
+  .pub {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .pub p {
+    margin: 0;
+  }
+  .pub-title {
+    font-family: var(--serif);
+    font-size: 1.08rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .pub-authors {
+    font-size: 0.92rem;
+    color: var(--muted);
+    margin-top: 4px !important;
+  }
+  .pub-venue {
+    font-size: 0.92rem;
+  }
+  .pub-venue .tag {
+    margin-left: 8px;
+  }
+  .pub-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  .bib summary {
+    list-style: none;
+  }
+  .bib summary::-webkit-details-marker {
+    display: none;
+  }
+  .bib[open] {
+    flex-basis: 100%;
+  }
+  .bib pre {
+    font-size: 0.78rem;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    overflow-x: auto;
+    margin: 8px 0 6px;
+  }
+</style>
+
+<script>
+  document.addEventListener('click', async (e) => {
+    const b = (e.target as Element).closest<HTMLButtonElement>('button[data-copy]');
+    if (!b) return;
+    try {
+      await navigator.clipboard.writeText(b.dataset.copy ?? '');
+      const old = b.textContent;
+      b.textContent = b.dataset.done ?? 'Copied';
+      setTimeout(() => (b.textContent = old), 1500);
+    } catch {
+      /* clipboard unavailable: the BibTeX is still visible to select by hand */
+    }
+  });
+</script>

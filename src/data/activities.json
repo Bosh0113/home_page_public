@@ -1,542 +1,346 @@
 {
-  "academic": {
-    "title": {
-      "en": "Academic Activities",
-      "zh": "科研活动",
-      "ja": "研究活動"
-    },
-    "events": [
-      {
-        "date": {
-          "en": "May 23-25, 2026, Chiba, Japan",
-          "zh": "2026年5月23日-25日，千叶，日本",
-          "ja": "2026年5月23日-25日, 千葉 日本"
-        },
-        "name": {
-          "en": "4th Expert Workshop",
-          "zh": "4th Expert Workshop",
-          "ja": "4th Expert Workshop"
-        },
-        "subtitle": {
-          "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
-        },
-        "images": "reference/18",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Aug 1-2, 2025, Singapore",
-          "zh": "2025年8月1日-2日，新加坡",
-          "ja": "2025年8月1日-2日, シンガポール"
-        },
-        "name": {
-          "en": "3rd Expert Workshop",
-          "zh": "3rd Expert Workshop",
-          "ja": "3rd Expert Workshop"
-        },
-        "subtitle": {
-          "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
-        },
-        "images": "reference/17",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Mar 29-30, 2025, Nanjing, China",
-          "zh": "2025年3月29日-30日，南京，中国",
-          "ja": "2025年3月29日-30日, 南京 中国"
-        },
-        "name": {
-          "en": "3rd Terrestrial Evapotranspiration Conference in China",
-          "zh": "第三届中国陆面蒸散发研究大会",
-          "ja": "第3回 中国陸面蒸発散研究大会"
-        },
-        "subtitle": {
-          "en": "Supporting Sustainable Development in the Digital Age",
-          "zh": "支撑数字时代的可持续发展",
-          "ja": "デジタル時代を支える持続可能な発展"
-        },
-        "images": "reference/16",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Oct 28-Nov 2, 2024, Wuhan, China",
-          "zh": "2024年10月28日-11月2日，武汉 中国",
-          "ja": "2024年10月28日-11月2日, 武漢 中国"
-        },
-        "name": {
-          "en": "AsiaFlux Conference 2024",
-          "zh": "AsiaFlux Conference 2024",
-          "ja": "AsiaFlux Conference 2024"
-        },
-        "subtitle": {
-          "en": "Biosphere—Atmosphere Interactions and Carbon Dynamics in Asian Ecosystems",
-          "zh": "Biosphere—Atmosphere Interactions and Carbon Dynamics in Asian Ecosystems",
-          "ja": "Biosphere—Atmosphere Interactions and Carbon Dynamics in Asian Ecosystems"
-        },
-        "images": "reference/15",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "Oct 25-28, 2024, Nanjing, China",
-          "zh": "2024年10月25日-28日，南京 中国",
-          "ja": "2024年10月25日-28日, 南京 中国"
-        },
-        "name": {
-          "en": "3rd International Workshop",
-          "zh": "3rd International Workshop",
-          "ja": "3rd International Workshop"
-        },
-        "subtitle": {
-          "en": "on Geographic Modeling and Simulation",
-          "zh": "on Geographic Modeling and Simulation",
-          "ja": "on Geographic Modeling and Simulation"
-        },
-        "images": "reference/14",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Jun 28-29, 2024, Seoul, South Korea",
-          "zh": "2024年6月28日-29日，韩国 首尔",
-          "ja": "2024年6月28日-29日, 韓国 ソウル"
-        },
-        "name": {
-          "en": "2nd Expert Workshop",
-          "zh": "2nd Expert Workshop",
-          "ja": "2nd Expert Workshop"
-        },
-        "subtitle": {
-          "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
-        },
-        "images": "reference/13",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Dec 11-15, 2023, San Francisco, USA",
-          "zh": "2023年12月11日-15日，美国 旧金山",
-          "ja": "2023年12月11日-15日, 米国 サンフランシスコ"
-        },
-        "name": {
-          "en": "AGU Fall Meeting 2023",
-          "zh": "AGU Fall Meeting 2023",
-          "ja": "AGU Fall Meeting 2023"
-        },
-        "subtitle": {
-          "en": "Wide. Open. Science.",
-          "zh": "Wide. Open. Science.",
-          "ja": "Wide. Open. Science."
-        },
-        "images": "reference/12",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "Nov 27-Dec 01, 2023, Jeju, Korea",
-          "zh": "2023年11月27日-12月1日，韩国 济州",
-          "ja": "2023年11月27日-12月1日, 韓国 済州"
-        },
-        "name": {
-          "en": "AsiaFlux Conference 2023",
-          "zh": "AsiaFlux Conference 2023",
-          "ja": "AsiaFlux Conference 2023"
-        },
-        "subtitle": {
-          "en": "The Role of AsiaFlux in the Era of Carbon Neutral and Beyond",
-          "zh": "The Role of AsiaFlux in the Era of Carbon Neutral and Beyond",
-          "ja": "The Role of AsiaFlux in the Era of Carbon Neutral and Beyond"
-        },
-        "images": "reference/11",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "Aug 07-09, 2023, Hawaii, USA",
-          "zh": "2023年8月7日-9日，美国 夏威夷",
-          "ja": "2023年8月7日-9日，米国 ハワイ"
-        },
-        "name": {
-          "en": "1st Expert Workshop",
-          "zh": "1st Expert Workshop",
-          "ja": "1st Expert Workshop"
-        },
-        "subtitle": {
-          "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
-          "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
-        },
-        "images": "reference/10",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "May 21-26, 2023, Chiba, Japan",
-          "zh": "2023年5月21日-26日，日本 千叶",
-          "ja": "2023年5月21日-26日，日本 千葉"
-        },
-        "name": {
-          "en": "Japan Geoscience Union Meeting 2023",
-          "zh": "2023年日本地球科学联盟（JpGU）会议",
-          "ja": "日本地球惑星科学連合2023年大会"
-        },
-        "images": "reference/9",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "Mar 06-07, 2023, Tokyo, Japan",
-          "zh": "2023年3月6日-7日，日本 东京",
-          "ja": "2023年3月6日-7日，日本 東京"
-        },
-        "name": {
-          "en": "31st IIS forum",
-          "zh": "第31届IIS论坛",
-          "ja": "第31回生研フォーラム"
-        },
-        "subtitle": {
-          "en": "Earth observation, disaster monitoring and risk assessment from space",
-          "zh": "从宇宙空间进行地球观测、灾害监测和风险评估",
-          "ja": "「宇宙からの地球環境・災害のモニタリングとリスク評価」"
-        },
-        "images": "reference/8",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Jan 31-Feb 03, 2023, Auckland, New Zealand",
-          "zh": "2023年1月31日-2月3日，新西兰 奥克兰",
-          "ja": "2023年1月31日-2月3日，ニュージーランド オークランド"
-        },
-        "name": {
-          "en": "iLEAPS-OzFlux Joint Conference 2023",
-          "zh": "iLEAPS-OzFlux Joint Conference 2023",
-          "ja": "iLEAPS-OzFlux Joint Conference 2023"
-        },
-        "subtitle": {
-          "en": "Biosphere-Atmosphere Interactions and Global Change from Microbial to Planetary Scales",
-          "zh": "Biosphere-Atmosphere Interactions and Global Change from Microbial to Planetary Scales",
-          "ja": "Biosphere-Atmosphere Interactions and Global Change from Microbial to Planetary Scales"
-        },
-        "images": "reference/7",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "Dec 17-18, 2022, Online",
-          "zh": "2022年12月17日-18日，线上",
-          "ja": "2022年12月17日-18日, オンライン"
-        },
-        "name": {
-          "en": "2nd Workshop of Asian Young Geographers",
-          "zh": "第二届亚洲青年地理学家研讨会",
-          "ja": "第2回アジア青年地理学者ワークショップ"
-        },
-        "subtitle": {
-          "en": "\"Sustainable Development and Asian Challenges\"",
-          "zh": "可持续发展与亚洲挑战",
-          "ja": "持続可能な開発とアジアの課題"
-        },
-        "images": "reference/6",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Nov 29-30, 2022, Tsu, Japan",
-          "zh": "2022年11月29日-30日，日本 津",
-          "ja": "2022年11月29日-30日，日本 津"
-        },
-        "name": {
-          "en": "73th Conference of the Remote Sensing Society of Japan (RSSJ)",
-          "zh": "第73回 日本遥感学会学术讲演会",
-          "ja": "(一社)日本リモートセンシング学会 第73回（令和4年度秋季）学術講演会"
-        },
-        "subtitle": {
-          "en": "\"Land Surface Observation by New Generation Geostationary Meteorological Satellite\" Special Session",
-          "zh": "“基于新一代静止气象卫星的陆域观测”分会场",
-          "ja": "「新世代静止気象衛星による陸面観測」特別セッション"
-        },
-        "images": "reference/5",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "Aug 01-05, 2022, Online",
-          "zh": "2022年8月1日-5日，线上",
-          "ja": "2022年8月1日-5日, オンライン"
-        },
-        "name": {
-          "en": "Asia Oceania Geosciences Society (AOGS)",
-          "zh": "Asia Oceania Geosciences Society (AOGS)",
-          "ja": "Asia Oceania Geosciences Society (AOGS)"
-        },
-        "subtitle": {
-          "en": "\"AOGS2022 Virtual 19th Annual Meeting\"",
-          "zh": "AOGS2022 Virtual 19th Annual Meeting",
-          "ja": "AOGS2022 Virtual 19th Annual Meeting"
-        },
-        "images": "reference/4",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "Dec 18-19, 2021, Online",
-          "zh": "2021年12月18日-19日，线上",
-          "ja": "2021年12月18日-19日, オンライン"
-        },
-        "name": {
-          "en": "1st Workshop of Asian Young Geographers",
-          "zh": "第一届亚洲青年地理学家研讨会",
-          "ja": "第1回アジア青年地理学者ワークショップ"
-        },
-        "subtitle": {
-          "en": "\"Young Geographers Response to Challenges in Asia\"",
-          "zh": "青年地理学家应对亚洲的挑战",
-          "ja": "青年地理学者はアジアの挑戦に対応する"
-        },
-        "images": "reference/3",
-        "show": true
-      },
-      {
-        "date": {
-          "en": "Oct 30-Nov 20, 2019, Fuzhou, China",
-          "zh": "2019年10月30日-11月1日，中国 福州",
-          "ja": "2019年10月30日-11月1日，中国 福州"
-        },
-        "name": {
-          "en": "7th Conference on Virtual Geographic Environments (China)",
-          "zh": "第七届全国虚拟地理环境学术会议（CVGE2019）",
-          "ja": "第七回全国虚拟地理環境学術会議（CVGE2019）"
-        },
-        "subtitle": {
-          "en": "\"Virtual geographic environments in the era of big data\"",
-          "zh": "大数据时代的虚拟地理环境",
-          "ja": "大データ時代の虚拟地理環境"
-        },
-        "images": "reference/2",
-        "show": false
-      },
-      {
-        "date": {
-          "en": "May 18-20, 2019, Nanjing, China",
-          "zh": "2019年5月18日-20日，中国 南京",
-          "ja": "2019年5月18日-20日，中国 南京"
-        },
-        "name": {
-          "en": "1st Regional Conference on Environmental Modeling and Software (Asian Region)",
-          "zh": "国际环境建模与软件协会第一届区域会议（亚洲区域）",
-          "ja": "国際環境モデリングとソフトウェア協会第一回地域会議（アジア地域）"
-        },
-        "subtitle": {
-          "en": "\"Modelling for Environmental Sustainability: Asia’s Next Great Challenge\"",
-          "zh": "环境可持续发展建模：亚洲未来重大挑战",
-          "ja": "環境の持続可能な発展モデル化：アジアの未来における重大な挑戦"
-        },
-        "images": "reference/1",
-        "show": false
-      }
-    ]
+  "title": {
+    "en": "Academic Activities",
+    "zh": "科研活动",
+    "ja": "研究活動"
   },
-  "groups": [
+  "events": [
     {
-      "title": {
-        "en": "Voluntary Activities",
-        "zh": "志愿活动",
-        "ja": "ボランティア活動"
+      "date": {
+        "en": "May 23-25, 2026, Chiba, Japan",
+        "zh": "2026年5月23日-25日，千叶，日本",
+        "ja": "2026年5月23日-25日, 千葉 日本"
       },
-      "items": [
-        {
-          "text": {
-            "en": "Assisted in First Aid Training",
-            "zh": "协助举办急救培训",
-            "ja": "応急処置トレーニング支援"
-          },
-          "year": "2014"
-        },
-        {
-          "text": {
-            "en": "First Aid Knowledge Lecture (Speaker)",
-            "zh": "急救知识讲演",
-            "ja": "応急知識講座（講演者）"
-          },
-          "year": "2014"
-        },
-        {
-          "text": {
-            "en": "Organized and participated in voluntary blood donation activities",
-            "zh": "组织并参加志愿献血活动",
-            "ja": "献血活動"
-          },
-          "year": "2014 - 2015"
-        },
-        {
-          "text": {
-            "en": "Led a team to visit the \"Late Sunny\" Children's Welfare home",
-            "zh": "带队慰问“晚晴”儿童福利院",
-            "ja": "「晚晴」児童养护施设訪問（リーダー）"
-          },
-          "year": "2016"
-        },
-        {
-          "text": {
-            "en": "Participated in volunteer service in Nanjing Metro Station",
-            "zh": "参与南京市地铁站志愿服务",
-            "ja": "南京地下鉄駅ボランティア活動"
-          },
-          "year": "2016"
-        },
-        {
-          "text": {
-            "en": "Participated in the volunteer service of Nanjing Red Cross clothing Donation Center",
-            "zh": "参与南京市红十字衣物捐赠中心的志愿服务",
-            "ja": "南京赤十字社中古服寄付センターボランティア活動"
-          },
-          "year": "2017"
-        },
-        {
-          "text": {
-            "en": "Organized a clothes donation activity",
-            "zh": "组织“衣‘旧’暖人心”衣物捐赠活动",
-            "ja": "南京信息工程大学中古服寄付活動を組織"
-          },
-          "year": "2017"
-        },
-        {
-          "text": {
-            "en": "Undergraduate teaching assistance (Design and development of GIS)",
-            "zh": "本科生教学帮扶（GIS设计与开发）",
-            "ja": "学部生の教育支援「GISデザインと開発」"
-          },
-          "year": "2019"
-        }
-      ],
-      "images": "activity/volunteer"
+      "name": {
+        "en": "4th Expert Workshop",
+        "zh": "4th Expert Workshop",
+        "ja": "4th Expert Workshop"
+      },
+      "subtitle": {
+        "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
+      },
+      "images": "reference/18",
+      "show": true
     },
     {
-      "title": {
-        "en": "Club Activities",
-        "zh": "社团活动",
-        "ja": "サークル活動"
+      "date": {
+        "en": "Aug 1-2, 2025, Singapore",
+        "zh": "2025年8月1日-2日，新加坡",
+        "ja": "2025年8月1日-2日, シンガポール"
       },
-      "items": [
-        {
-          "text": {
-            "en": "Riding Club of NUIST",
-            "zh": "南信大骑行社",
-            "ja": "南京信息工程大学骑行社「サイクリングサークル」"
-          },
-          "year": "2014 - 2016"
-        },
-        {
-          "text": {
-            "en": "\"Confident English\" Spoken English Interest-oriented Class",
-            "zh": "“自信英语”英语口语兴趣班",
-            "ja": "「自信英语」英語の会話クラス"
-          },
-          "year": "2019"
-        }
-      ],
-      "images": "activity/club"
+      "name": {
+        "en": "3rd Expert Workshop",
+        "zh": "3rd Expert Workshop",
+        "ja": "3rd Expert Workshop"
+      },
+      "subtitle": {
+        "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
+      },
+      "images": "reference/17",
+      "show": true
     },
     {
-      "title": {
-        "en": "Sports Activities",
-        "zh": "体育活动",
-        "ja": "スポーツ活動"
+      "date": {
+        "en": "Mar 29-30, 2025, Nanjing, China",
+        "zh": "2025年3月29日-30日，南京，中国",
+        "ja": "2025年3月29日-30日, 南京 中国"
       },
-      "items": [
-        {
-          "text": {
-            "en": "The 9th Cheerleading Competition of NUIST",
-            "zh": "南信大第九届啦啦操大赛",
-            "ja": "南信大第9回チアリーディング大会"
-          },
-          "year": "2015"
-        },
-        {
-          "text": {
-            "en": "Track and Field Team of NUIST (Javelin)",
-            "zh": "南信大校田径队（标枪）",
-            "ja": "南信大陸上チーム「槍投げ」"
-          },
-          "year": "2016 - 2017"
-        },
-        {
-          "text": {
-            "en": "Climbing Mt. Fuji",
-            "zh": "登顶富士山",
-            "ja": "富士登山"
-          },
-          "year": "2022"
-        }
-      ],
-      "images": "activity/sports"
+      "name": {
+        "en": "3rd Terrestrial Evapotranspiration Conference in China",
+        "zh": "第三届中国陆面蒸散发研究大会",
+        "ja": "第3回 中国陸面蒸発散研究大会"
+      },
+      "subtitle": {
+        "en": "Supporting Sustainable Development in the Digital Age",
+        "zh": "支撑数字时代的可持续发展",
+        "ja": "デジタル時代を支える持続可能な発展"
+      },
+      "images": "reference/16",
+      "show": true
     },
     {
-      "title": {
-        "en": "Position",
-        "zh": "担任职务",
-        "ja": "職務"
+      "date": {
+        "en": "Oct 28-Nov 2, 2024, Wuhan, China",
+        "zh": "2024年10月28日-11月2日，武汉 中国",
+        "ja": "2024年10月28日-11月2日, 武漢 中国"
       },
-      "items": [
-        {
-          "text": {
-            "en": "Officer of the Red Cross Society (NUIST)",
-            "zh": "南京信息工程大学红十字会干事",
-            "ja": "南京信息工程大学赤十字社幹事"
-          },
-          "year": "2014 - 2015"
-        },
-        {
-          "text": {
-            "en": "Officer of the Red Cross Society (School)",
-            "zh": "地理与遥感学院红十字会干事",
-            "ja": "地理とリモートセンシング学院赤十字社幹事"
-          },
-          "year": "2014 - 2016"
-        },
-        {
-          "text": {
-            "en": "Vice-chairman of the Red Cross Society (School)",
-            "zh": "地理与遥感学院红十字会副会长",
-            "ja": "地理とリモートセンシング学院赤十字社副会長"
-          },
-          "year": "2016 - 2017"
-        },
-        {
-          "text": {
-            "en": "Commissary in Charge of Sports (Class)",
-            "zh": "班级体育委员",
-            "ja": "クラススポーツ委員"
-          },
-          "year": "2014 - 2018"
-        }
-      ]
+      "name": {
+        "en": "AsiaFlux Conference 2024",
+        "zh": "AsiaFlux Conference 2024",
+        "ja": "AsiaFlux Conference 2024"
+      },
+      "subtitle": {
+        "en": "Biosphere—Atmosphere Interactions and Carbon Dynamics in Asian Ecosystems",
+        "zh": "Biosphere—Atmosphere Interactions and Carbon Dynamics in Asian Ecosystems",
+        "ja": "Biosphere—Atmosphere Interactions and Carbon Dynamics in Asian Ecosystems"
+      },
+      "images": "reference/15",
+      "show": false
     },
     {
-      "title": {
-        "en": "Social Experience",
-        "zh": "社会体验",
-        "ja": "社会経験"
+      "date": {
+        "en": "Oct 25-28, 2024, Nanjing, China",
+        "zh": "2024年10月25日-28日，南京 中国",
+        "ja": "2024年10月25日-28日, 南京 中国"
       },
-      "items": [
-        {
-          "text": {
-            "en": "Part-time Tutor (Junior High School Mathematics and Physics)",
-            "zh": "兼职家庭教师（初中数学和物理）",
-            "ja": "家庭教師のアルバイト「中学の数学と物理」"
-          },
-          "year": "2016"
-        }
-      ]
+      "name": {
+        "en": "3rd International Workshop",
+        "zh": "3rd International Workshop",
+        "ja": "3rd International Workshop"
+      },
+      "subtitle": {
+        "en": "on Geographic Modeling and Simulation",
+        "zh": "on Geographic Modeling and Simulation",
+        "ja": "on Geographic Modeling and Simulation"
+      },
+      "images": "reference/14",
+      "show": true
+    },
+    {
+      "date": {
+        "en": "Jun 28-29, 2024, Seoul, South Korea",
+        "zh": "2024年6月28日-29日，韩国 首尔",
+        "ja": "2024年6月28日-29日, 韓国 ソウル"
+      },
+      "name": {
+        "en": "2nd Expert Workshop",
+        "zh": "2nd Expert Workshop",
+        "ja": "2nd Expert Workshop"
+      },
+      "subtitle": {
+        "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
+      },
+      "images": "reference/13",
+      "show": true
+    },
+    {
+      "date": {
+        "en": "Dec 11-15, 2023, San Francisco, USA",
+        "zh": "2023年12月11日-15日，美国 旧金山",
+        "ja": "2023年12月11日-15日, 米国 サンフランシスコ"
+      },
+      "name": {
+        "en": "AGU Fall Meeting 2023",
+        "zh": "AGU Fall Meeting 2023",
+        "ja": "AGU Fall Meeting 2023"
+      },
+      "subtitle": {
+        "en": "Wide. Open. Science.",
+        "zh": "Wide. Open. Science.",
+        "ja": "Wide. Open. Science."
+      },
+      "images": "reference/12",
+      "show": false
+    },
+    {
+      "date": {
+        "en": "Nov 27-Dec 01, 2023, Jeju, Korea",
+        "zh": "2023年11月27日-12月1日，韩国 济州",
+        "ja": "2023年11月27日-12月1日, 韓国 済州"
+      },
+      "name": {
+        "en": "AsiaFlux Conference 2023",
+        "zh": "AsiaFlux Conference 2023",
+        "ja": "AsiaFlux Conference 2023"
+      },
+      "subtitle": {
+        "en": "The Role of AsiaFlux in the Era of Carbon Neutral and Beyond",
+        "zh": "The Role of AsiaFlux in the Era of Carbon Neutral and Beyond",
+        "ja": "The Role of AsiaFlux in the Era of Carbon Neutral and Beyond"
+      },
+      "images": "reference/11",
+      "show": false
+    },
+    {
+      "date": {
+        "en": "Aug 07-09, 2023, Hawaii, USA",
+        "zh": "2023年8月7日-9日，美国 夏威夷",
+        "ja": "2023年8月7日-9日，米国 ハワイ"
+      },
+      "name": {
+        "en": "1st Expert Workshop",
+        "zh": "1st Expert Workshop",
+        "ja": "1st Expert Workshop"
+      },
+      "subtitle": {
+        "en": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "zh": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring",
+        "ja": "on Advancing International Constellation of Geostationary Satellites for Terrestrial Monitoring"
+      },
+      "images": "reference/10",
+      "show": true
+    },
+    {
+      "date": {
+        "en": "May 21-26, 2023, Chiba, Japan",
+        "zh": "2023年5月21日-26日，日本 千叶",
+        "ja": "2023年5月21日-26日，日本 千葉"
+      },
+      "name": {
+        "en": "Japan Geoscience Union Meeting 2023",
+        "zh": "2023年日本地球科学联盟（JpGU）会议",
+        "ja": "日本地球惑星科学連合2023年大会"
+      },
+      "images": "reference/9",
+      "show": false
+    },
+    {
+      "date": {
+        "en": "Mar 06-07, 2023, Tokyo, Japan",
+        "zh": "2023年3月6日-7日，日本 东京",
+        "ja": "2023年3月6日-7日，日本 東京"
+      },
+      "name": {
+        "en": "31st IIS forum",
+        "zh": "第31届IIS论坛",
+        "ja": "第31回生研フォーラム"
+      },
+      "subtitle": {
+        "en": "Earth observation, disaster monitoring and risk assessment from space",
+        "zh": "从宇宙空间进行地球观测、灾害监测和风险评估",
+        "ja": "「宇宙からの地球環境・災害のモニタリングとリスク評価」"
+      },
+      "images": "reference/8",
+      "show": true
+    },
+    {
+      "date": {
+        "en": "Jan 31-Feb 03, 2023, Auckland, New Zealand",
+        "zh": "2023年1月31日-2月3日，新西兰 奥克兰",
+        "ja": "2023年1月31日-2月3日，ニュージーランド オークランド"
+      },
+      "name": {
+        "en": "iLEAPS-OzFlux Joint Conference 2023",
+        "zh": "iLEAPS-OzFlux Joint Conference 2023",
+        "ja": "iLEAPS-OzFlux Joint Conference 2023"
+      },
+      "subtitle": {
+        "en": "Biosphere-Atmosphere Interactions and Global Change from Microbial to Planetary Scales",
+        "zh": "Biosphere-Atmosphere Interactions and Global Change from Microbial to Planetary Scales",
+        "ja": "Biosphere-Atmosphere Interactions and Global Change from Microbial to Planetary Scales"
+      },
+      "images": "reference/7",
+      "show": false
+    },
+    {
+      "date": {
+        "en": "Dec 17-18, 2022, Online",
+        "zh": "2022年12月17日-18日，线上",
+        "ja": "2022年12月17日-18日, オンライン"
+      },
+      "name": {
+        "en": "2nd Workshop of Asian Young Geographers",
+        "zh": "第二届亚洲青年地理学家研讨会",
+        "ja": "第2回アジア青年地理学者ワークショップ"
+      },
+      "subtitle": {
+        "en": "\"Sustainable Development and Asian Challenges\"",
+        "zh": "可持续发展与亚洲挑战",
+        "ja": "持続可能な開発とアジアの課題"
+      },
+      "images": "reference/6",
+      "show": true
+    },
+    {
+      "date": {
+        "en": "Nov 29-30, 2022, Tsu, Japan",
+        "zh": "2022年11月29日-30日，日本 津",
+        "ja": "2022年11月29日-30日，日本 津"
+      },
+      "name": {
+        "en": "73th Conference of the Remote Sensing Society of Japan (RSSJ)",
+        "zh": "第73回 日本遥感学会学术讲演会",
+        "ja": "(一社)日本リモートセンシング学会 第73回（令和4年度秋季）学術講演会"
+      },
+      "subtitle": {
+        "en": "\"Land Surface Observation by New Generation Geostationary Meteorological Satellite\" Special Session",
+        "zh": "“基于新一代静止气象卫星的陆域观测”分会场",
+        "ja": "「新世代静止気象衛星による陸面観測」特別セッション"
+      },
+      "images": "reference/5",
+      "show": false
+    },
+    {
+      "date": {
+        "en": "Aug 01-05, 2022, Online",
+        "zh": "2022年8月1日-5日，线上",
+        "ja": "2022年8月1日-5日, オンライン"
+      },
+      "name": {
+        "en": "Asia Oceania Geosciences Society (AOGS)",
+        "zh": "Asia Oceania Geosciences Society (AOGS)",
+        "ja": "Asia Oceania Geosciences Society (AOGS)"
+      },
+      "subtitle": {
+        "en": "\"AOGS2022 Virtual 19th Annual Meeting\"",
+        "zh": "AOGS2022 Virtual 19th Annual Meeting",
+        "ja": "AOGS2022 Virtual 19th Annual Meeting"
+      },
+      "images": "reference/4",
+      "show": false
+    },
+    {
+      "date": {
+        "en": "Dec 18-19, 2021, Online",
+        "zh": "2021年12月18日-19日，线上",
+        "ja": "2021年12月18日-19日, オンライン"
+      },
+      "name": {
+        "en": "1st Workshop of Asian Young Geographers",
+        "zh": "第一届亚洲青年地理学家研讨会",
+        "ja": "第1回アジア青年地理学者ワークショップ"
+      },
+      "subtitle": {
+        "en": "\"Young Geographers Response to Challenges in Asia\"",
+        "zh": "青年地理学家应对亚洲的挑战",
+        "ja": "青年地理学者はアジアの挑戦に対応する"
+      },
+      "images": "reference/3",
+      "show": true
+    },
+    {
+      "date": {
+        "en": "Oct 30-Nov 20, 2019, Fuzhou, China",
+        "zh": "2019年10月30日-11月1日，中国 福州",
+        "ja": "2019年10月30日-11月1日，中国 福州"
+      },
+      "name": {
+        "en": "7th Conference on Virtual Geographic Environments (China)",
+        "zh": "第七届全国虚拟地理环境学术会议（CVGE2019）",
+        "ja": "第七回全国虚拟地理環境学術会議（CVGE2019）"
+      },
+      "subtitle": {
+        "en": "\"Virtual geographic environments in the era of big data\"",
+        "zh": "大数据时代的虚拟地理环境",
+        "ja": "大データ時代の虚拟地理環境"
+      },
+      "images": "reference/2",
+      "show": false
+    },
+    {
+      "date": {
+        "en": "May 18-20, 2019, Nanjing, China",
+        "zh": "2019年5月18日-20日，中国 南京",
+        "ja": "2019年5月18日-20日，中国 南京"
+      },
+      "name": {
+        "en": "1st Regional Conference on Environmental Modeling and Software (Asian Region)",
+        "zh": "国际环境建模与软件协会第一届区域会议（亚洲区域）",
+        "ja": "国際環境モデリングとソフトウェア協会第一回地域会議（アジア地域）"
+      },
+      "subtitle": {
+        "en": "\"Modelling for Environmental Sustainability: Asia’s Next Great Challenge\"",
+        "zh": "环境可持续发展建模：亚洲未来重大挑战",
+        "ja": "環境の持続可能な発展モデル化：アジアの未来における重大な挑戦"
+      },
+      "images": "reference/1",
+      "show": false
     }
   ]
 }

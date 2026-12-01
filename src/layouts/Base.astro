@@ -10,12 +10,12 @@ interface Props {
 const { lang, page, title } = Astro.props;
 const ui = t(lang);
 const name = l(profile.name, lang)!;
-const fullTitle = title ? `${title} | ${name}` : name;
-const description = `${name} — ${l(profile.employment[0].role, lang)}`;
+const fullTitle = title ? `${title} | ${name}` : `${name} — ${l(profile.employment[0].role, lang)}`;
+const description = l(profile.summary, lang)!;
 const nav: { page: Page; label: string }[] = [
   { page: '', label: ui.nav.home },
   { page: 'research', label: ui.nav.research },
-  { page: 'achievements', label: ui.nav.achievements },
+  { page: 'publications', label: ui.nav.publications },
   { page: 'activities', label: ui.nav.activities },
 ];
 const abs = (path: string) => new URL(path, Astro.site).href;
@@ -28,7 +28,7 @@ const abs = (path: string) => new URL(path, Astro.site).href;
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="icon" href={url('favicon.ico')} />
+    <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
     <link rel="canonical" href={abs(pageUrl(lang, page))} />
     {locales.map((x) => <link rel="alternate" hreflang={langMeta[x].htmlLang} href={abs(pageUrl(x, page))} />)}
     <link rel="alternate" hreflang="x-default" href={abs(pageUrl('en', page))} />
@@ -37,12 +37,25 @@ const abs = (path: string) => new URL(path, Astro.site).href;
     <meta property="og:description" content={description} />
     <meta property="og:url" content={abs(pageUrl(lang, page))} />
     <meta name="color-scheme" content="light dark" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap"
+    />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
     <header class="site-header">
       <div class="wrap header-inner">
-        <a class="brand" href={pageUrl(lang, '')}>{name}</a>
+        <a class="brand" href={pageUrl(lang, '')}>
+          <svg viewBox="0 0 32 32" aria-hidden="true" class="brand-mark">
+            <circle cx="16" cy="16" r="9" fill="currentColor" />
+            <ellipse cx="16" cy="16" rx="14.5" ry="14.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" opacity=".6" />
+            <circle cx="26.3" cy="5.7" r="2.4" fill="var(--warm)" />
+          </svg>
+          {name}
+        </a>
         <nav class="nav" aria-label="Main">
           {
             nav.map((n) => (
@@ -64,12 +77,23 @@ const abs = (path: string) => new URL(path, Astro.site).href;
       </div>
     </header>
 
-    <main id="main" class="wrap">
+    <main id="main">
       <slot />
     </main>
 
     <footer class="site-footer">
-      <div class="wrap">© {new Date().getFullYear()} {name}</div>
+      <div class="wrap footer-inner">
+        <span>© {new Date().getFullYear()} {name}</span>
+        <span class="footer-links">
+          {
+            profile.links.map((x) => (
+              <a href={x.url} target="_blank" rel="noopener">
+                {x.name}
+              </a>
+            ))
+          }
+        </span>
+      </div>
     </footer>
 
     <dialog id="lightbox" aria-label="Image viewer">
@@ -92,31 +116,41 @@ const abs = (path: string) => new URL(path, Astro.site).href;
 
     <style is:global>
       :root {
-        --bg: #f7f7f5;
+        --bg: #fbfaf7;
         --surface: #ffffff;
-        --text: #1d2125;
-        --muted: #5f6872;
-        --border: #e3e4e2;
-        --accent: #1f5f8b;
-        --accent-soft: #e6eff6;
-        --radius: 10px;
-        --font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+        --surface-2: #f2f0ea;
+        --text: #18222c;
+        --muted: #5b6670;
+        --border: #e4e1d8;
+        --accent: #164e78;
+        --accent-2: #2f7d5b;
+        --warm: #c9892e;
+        --accent-soft: #e5eef5;
+        --radius: 12px;
+        --serif: 'Source Serif 4', 'Source Serif Pro', Georgia, 'Noto Serif SC', 'Noto Serif JP', serif;
+        --sans: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        --font: var(--sans);
       }
       :lang(zh) {
-        --font: system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+        --font: Inter, system-ui, -apple-system, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+        --serif: 'Source Serif 4', Georgia, 'Songti SC', 'Noto Serif SC', 'SimSun', serif;
       }
       :lang(ja) {
-        --font: system-ui, -apple-system, 'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif;
+        --font: Inter, system-ui, -apple-system, 'Segoe UI', 'Hiragino Sans', 'Hiragino Kaku Gothic ProN', 'Yu Gothic UI', Meiryo, 'Noto Sans JP', sans-serif;
+        --serif: 'Source Serif 4', Georgia, 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
       }
       @media (prefers-color-scheme: dark) {
         :root {
-          --bg: #15181b;
-          --surface: #1d2125;
-          --text: #e6e8ea;
-          --muted: #9aa4ae;
-          --border: #2e3439;
-          --accent: #7cb8e4;
-          --accent-soft: #1f3344;
+          --bg: #0b1622;
+          --surface: #112131;
+          --surface-2: #0f1d2b;
+          --text: #e4ebf1;
+          --muted: #93a3b1;
+          --border: #213446;
+          --accent: #7cc0ee;
+          --accent-2: #6cc59a;
+          --warm: #e8b25e;
+          --accent-soft: #16324a;
         }
       }
       *,
@@ -133,20 +167,21 @@ const abs = (path: string) => new URL(path, Astro.site).href;
         color: var(--text);
         font-family: var(--font);
         font-size: 16px;
-        line-height: 1.65;
+        line-height: 1.7;
       }
       a {
         color: var(--accent);
-        text-underline-offset: 2px;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
       }
       img {
         max-width: 100%;
         height: auto;
       }
       .wrap {
-        max-width: 920px;
+        max-width: 960px;
         margin: 0 auto;
-        padding: 0 16px;
+        padding: 0 20px;
       }
       .skip {
         position: absolute;
@@ -164,25 +199,34 @@ const abs = (path: string) => new URL(path, Astro.site).href;
         position: sticky;
         top: 0;
         z-index: 5;
-        background: color-mix(in srgb, var(--surface) 92%, transparent);
-        backdrop-filter: blur(8px);
+        background: color-mix(in srgb, var(--bg) 88%, transparent);
+        backdrop-filter: blur(10px);
         border-bottom: 1px solid var(--border);
       }
       .header-inner {
         display: flex;
         flex-wrap: wrap;
         align-items: center;
-        gap: 4px 20px;
-        min-height: 60px;
+        gap: 4px 24px;
+        min-height: 64px;
         padding-top: 8px;
         padding-bottom: 8px;
       }
       .brand {
-        font-weight: 700;
-        font-size: 1.1rem;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        font-family: var(--serif);
+        font-weight: 600;
+        font-size: 1.15rem;
         color: var(--text);
         text-decoration: none;
         margin-right: auto;
+      }
+      .brand-mark {
+        width: 26px;
+        height: 26px;
+        color: var(--accent);
       }
       .nav,
       .langs {
@@ -196,30 +240,32 @@ const abs = (path: string) => new URL(path, Astro.site).href;
         text-decoration: none;
         padding: 4px 10px;
         border-radius: 6px;
-        font-size: 0.95rem;
+        font-size: 0.93rem;
       }
       .nav a:hover,
       .langs a:hover {
         color: var(--text);
-        background: var(--accent-soft);
+        background: var(--surface-2);
       }
       .nav a[aria-current='page'] {
         color: var(--accent);
         font-weight: 600;
+        box-shadow: inset 0 -2px 0 var(--accent);
+        border-radius: 0;
       }
       .langs {
         border-left: 1px solid var(--border);
         padding-left: 12px;
       }
       .langs a {
-        font-size: 0.85rem;
+        font-size: 0.82rem;
         padding: 3px 7px;
       }
       .langs a[aria-current='true'] {
         color: var(--text);
         font-weight: 600;
       }
-      @media (max-width: 720px) {
+      @media (max-width: 760px) {
         .site-header {
           position: static;
         }
@@ -231,23 +277,31 @@ const abs = (path: string) => new URL(path, Astro.site).href;
         }
         .nav {
           margin-right: auto;
-        }
-        .nav a {
-          padding: 4px 8px 4px 0;
+          margin-left: -10px;
         }
         .langs {
           border-left: 0;
           padding-left: 0;
-          margin-left: -7px;
         }
       }
 
       main {
-        padding-top: 32px;
-        padding-bottom: 48px;
+        padding-bottom: 56px;
+      }
+      .page-head {
+        padding: 48px 0 8px;
+      }
+      .page-head h1 {
+        font-family: var(--serif);
+        font-size: 2.2rem;
+        margin: 0;
+      }
+      .page-head p {
+        color: var(--muted);
+        margin: 6px 0 0;
       }
       section {
-        margin-bottom: 40px;
+        margin-top: 44px;
       }
       h1,
       h2,
@@ -255,10 +309,19 @@ const abs = (path: string) => new URL(path, Astro.site).href;
         line-height: 1.3;
       }
       h2 {
-        font-size: 1.3rem;
-        margin: 0 0 16px;
-        padding-bottom: 8px;
-        border-bottom: 1px solid var(--border);
+        font-family: var(--serif);
+        font-size: 1.45rem;
+        font-weight: 600;
+        margin: 0 0 18px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      h2::after {
+        content: '';
+        flex: 1;
+        height: 1px;
+        background: var(--border);
       }
       h3 {
         font-size: 1.05rem;
@@ -271,7 +334,7 @@ const abs = (path: string) => new URL(path, Astro.site).href;
         background: var(--surface);
         border: 1px solid var(--border);
         border-radius: var(--radius);
-        padding: 16px 20px;
+        padding: 18px 22px;
       }
       .stack > * + * {
         margin-top: 12px;
@@ -281,17 +344,67 @@ const abs = (path: string) => new URL(path, Astro.site).href;
         color: var(--muted);
         white-space: nowrap;
       }
-      ul.plain {
+      .plain {
         list-style: none;
         margin: 0;
         padding: 0;
+      }
+      .me {
+        font-weight: 600;
+        color: var(--text);
+        text-decoration: underline;
+        text-decoration-color: var(--warm);
+        text-decoration-thickness: 2px;
+        text-underline-offset: 3px;
+      }
+      .tag {
+        display: inline-block;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.02em;
+        padding: 1px 8px;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        vertical-align: 1px;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        font: inherit;
+        font-size: 0.8rem;
+        padding: 2px 10px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        background: var(--surface);
+        color: var(--accent);
+        text-decoration: none;
+        cursor: pointer;
+      }
+      .btn:hover {
+        background: var(--accent-soft);
       }
 
       .site-footer {
         border-top: 1px solid var(--border);
         color: var(--muted);
         font-size: 0.85rem;
-        padding: 20px 0 32px;
+        padding: 24px 0 36px;
+      }
+      .footer-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 8px 24px;
+      }
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 16px;
+      }
+      .footer-links a {
+        color: var(--muted);
       }
 
       #lightbox {

@@ -1,10 +1,10 @@
 {
   "en": {
     "nav": {
-      "home": "Information",
+      "home": "Home",
       "research": "Research",
-      "achievements": "Achievement",
-      "activities": "Activity",
+      "publications": "Publications",
+      "activities": "Events",
       "language": "Language"
     },
     "contact": "Contact",
@@ -34,14 +34,29 @@
     "certificates": "Achievements & Certificates",
     "colType": "Type",
     "colTitle": "Title",
-    "colYear": "Time"
+    "colYear": "Time",
+    "about": "About",
+    "news": "News",
+    "honors": "Selected Honors",
+    "journal": "Journal Articles",
+    "firstAuthorOnly": "First-author only",
+    "all": "All",
+    "cite": "BibTeX",
+    "copy": "Copy",
+    "copied": "Copied",
+    "oral": "Oral",
+    "poster": "Poster",
+    "researchInterests": "Research Interests",
+    "viewAll": "All publications →",
+    "submitted": "Submitted",
+    "geoCaption": "One day over the Asia–Pacific as seen by Himawari-8/9 from 35,786 km above 140.7°E — a new image every 10 minutes."
   },
   "zh": {
     "nav": {
-      "home": "基本信息",
-      "research": "科研学习",
-      "achievements": "成果奖项",
-      "activities": "其他活动",
+      "home": "主页",
+      "research": "研究",
+      "publications": "论文与报告",
+      "activities": "学术活动",
       "language": "语言"
     },
     "contact": "联系方式",
@@ -71,14 +86,29 @@
     "certificates": "成果&证书",
     "colType": "类型",
     "colTitle": "名称",
-    "colYear": "时间"
+    "colYear": "时间",
+    "about": "关于我",
+    "news": "近期动态",
+    "honors": "主要荣誉",
+    "journal": "期刊论文",
+    "firstAuthorOnly": "仅第一作者",
+    "all": "全部",
+    "cite": "BibTeX",
+    "copy": "复制",
+    "copied": "已复制",
+    "oral": "口头",
+    "poster": "海报",
+    "researchInterests": "研究方向",
+    "viewAll": "全部论文 →",
+    "submitted": "已投稿",
+    "geoCaption": "Himawari-8/9 在 140.7°E 上空 35,786 km 看到的亚太地区一天——每 10 分钟一张新图像。"
   },
   "ja": {
     "nav": {
-      "home": "基本情報",
-      "research": "研究紹介",
-      "achievements": "業績&受賞歴",
-      "activities": "他の活動",
+      "home": "ホーム",
+      "research": "研究",
+      "publications": "業績",
+      "activities": "学術活動",
       "language": "言語"
     },
     "contact": "連絡先",
@@ -108,6 +138,21 @@
     "certificates": "成果&資格",
     "colType": "タイプ",
     "colTitle": "タイトル",
-    "colYear": "時間"
+    "colYear": "時間",
+    "about": "自己紹介",
+    "news": "お知らせ",
+    "honors": "主な受賞",
+    "journal": "査読付き論文",
+    "firstAuthorOnly": "筆頭著者のみ",
+    "all": "すべて",
+    "cite": "BibTeX",
+    "copy": "コピー",
+    "copied": "コピーしました",
+    "oral": "口頭",
+    "poster": "ポスター",
+    "researchInterests": "研究分野",
+    "viewAll": "業績一覧 →",
+    "submitted": "投稿中",
+    "geoCaption": "東経140.7度・高度35,786 kmのひまわり8/9号から見たアジア・オセアニアの一日（10分ごとに新しい画像）。"
   }
 }

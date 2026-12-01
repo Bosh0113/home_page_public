@@ -1,0 +1,160 @@
+---
+import Base from '../../layouts/Base.astro';
+import PubItem from '../../components/PubItem.astro';
+import Authors from '../../components/Authors.astro';
+import { l, t, langPaths, type Lang } from '../../i18n';
+import pubs from '../../data/publications.json';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const ui = t(lang);
+const years = [...new Set(pubs.presentations.map((p) => p.date.slice(0, 4)))].sort().reverse();
+const typeLabel = (t: string) => (t === 'Oral' ? ui.oral : t === 'Poster' ? ui.poster : t);
+---
+
+<Base lang={lang} page="publications" title={ui.nav.publications}>
+  <div class="wrap">
+    <header class="page-head">
+      <h1>{ui.nav.publications}</h1>
+    </header>
+
+    <section>
+      <h2>{ui.inPreparation}</h2>
+      <ul class="plain">
+        {pubs.inPreparation.map((p) => <PubItem pub={p} status={ui.submitted} />)}
+      </ul>
+    </section>
+
+    <section>
+      <h2>{ui.journal}</h2>
+      <div class="filter" role="group">
+        <button type="button" class="btn" data-filter="all" aria-pressed="true">{ui.all} ({pubs.journal.length})</button>
+        <button type="button" class="btn" data-filter="first" aria-pressed="false">
+          {ui.firstAuthorOnly} ({pubs.journal.filter((p) => p.firstAuthor).length})
+        </button>
+      </div>
+      <ol class="plain journal">
+        {
+          pubs.journal.map((p) => (
+            <PubItem pub={p} citeLabel={ui.cite} copyLabel={ui.copy} copiedLabel={ui.copied} />
+          ))
+        }
+      </ol>
+    </section>
+
+    <section>
+      <h2>{ui.presentations}</h2>
+      {
+        years.map((y) => (
+          <div class="year-group">
+            <h3 class="year-label">{y}</h3>
+            <ul class="plain">
+              {pubs.presentations
+                .filter((p) => p.date.startsWith(y))
+                .map((p) => (
+                  <li class="talk">
+                    <p class="talk-title">
+                      {p.title} <span class="tag">{typeLabel(p.type)}</span>
+                    </p>
+                    <p class="muted small">
+                      <Authors authors={p.authors} />
+                    </p>
+                    <p class="small">
+                      {p.event} · <span class="year">{p.date.replaceAll('-', '/')}</span>
+                    </p>
+                  </li>
+                ))}
+            </ul>
+          </div>
+        ))
+      }
+    </section>
+
+    <section>
+      <h2>{ui.theses}</h2>
+      <dl class="theses">
+        {
+          pubs.theses.map((x) => (
+            <>
+              <dt>{l(x.degree, lang)}</dt>
+              <dd>{l(x.title, lang)}</dd>
+            </>
+          ))
+        }
+      </dl>
+    </section>
+  </div>
+</Base>
+
+<script>
+  const buttons = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+  buttons.forEach((b) =>
+    b.addEventListener('click', () => {
+      const firstOnly = b.dataset.filter === 'first';
+      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      document.querySelectorAll<HTMLElement>('.journal .pub').forEach((li) => {
+        li.hidden = firstOnly && li.dataset.first !== 'true';
+      });
+    })
+  );
+</script>
+
+<style>
+  .filter {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+  .filter .btn[aria-pressed='true'] {
+    background: var(--accent);
+    color: var(--surface);
+    border-color: var(--accent);
+  }
+  .year-group {
+    display: grid;
+    grid-template-columns: 4.5em 1fr;
+    gap: 12px;
+  }
+  .year-label {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    color: var(--muted);
+    padding-top: 10px;
+  }
+  .talk {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .talk p {
+    margin: 0;
+  }
+  .talk-title {
+    font-weight: 600;
+    line-height: 1.45;
+  }
+  .small {
+    font-size: 0.9rem;
+  }
+  .theses {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 20px;
+  }
+  .theses dt {
+    color: var(--muted);
+  }
+  .theses dd {
+    margin: 0;
+    font-family: var(--serif);
+  }
+  @media (max-width: 640px) {
+    .year-group,
+    .theses {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    .theses dd {
+      margin-bottom: 10px;
+    }
+  }
+</style>
