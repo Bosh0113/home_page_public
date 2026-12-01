@@ -27,10 +27,9 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          # Project site: https://bosh0113.github.io/home_page_public/
-          # After adding a custom domain, change these to the domain and "/".
-          SITE_URL: https://bosh0113.github.io
-          BASE_PATH: /home_page_public
+          # Custom domain: https://zhang-beichen.com/
+          SITE_URL: https://zhang-beichen.com
+          BASE_PATH: /
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
