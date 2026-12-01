@@ -26,6 +26,25 @@
     },
     {
       "date": {
+        "en": "Apr 19-22, 2026, Shanghai, China",
+        "zh": "2026年4月19日-22日，上海，中国",
+        "ja": "2026年4月19日-22日, 上海 中国"
+      },
+      "name": {
+        "en": "A3 Foresight Program 2026 International Workshop",
+        "zh": "A3 前瞻计划 2026 国际研讨会",
+        "ja": "A3フォーサイト・プログラム 2026 国際ワークショップ"
+      },
+      "subtitle": {
+        "en": "Study on ecosystem GHGs exchange and its response to climate change in Northeast Asia",
+        "zh": "东北亚生态系统温室气体交换及其对气候变化的响应研究",
+        "ja": "北東アジアにおける生態系の温室効果ガス交換と気候変動への応答に関する研究"
+      },
+      "images": "reference/19",
+      "show": true
+    },
+    {
+      "date": {
         "en": "Aug 1-2, 2025, Singapore",
         "zh": "2025年8月1日-2日，新加坡",
         "ja": "2025年8月1日-2日, シンガポール"
