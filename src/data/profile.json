@@ -1,0 +1,458 @@
+{
+  "name": {
+    "en": "ZHANG Beichen",
+    "zh": "张 北辰",
+    "ja": "張 北辰"
+  },
+  "email": "zbc0113(at)outlook.com",
+  "address": {
+    "en": "Center for Environmental Remote Sensing (CEReS), Chiba University, Japan, 263-8522",
+    "zh": "日本千叶大学环境遥感研究中心, 263-8522",
+    "ja": "千葉大学環境リモートセンシング研究センター, 263-8522"
+  },
+  "links": [
+    {
+      "name": "ORCiD",
+      "url": "https://orcid.org/0000-0001-9378-0250"
+    },
+    {
+      "name": "researchmap",
+      "url": "https://researchmap.jp/zhang-beichen"
+    },
+    {
+      "name": "ResearchGate",
+      "url": "https://www.researchgate.net/profile/Beichen-Zhang-7"
+    },
+    {
+      "name": "Github",
+      "url": "https://github.com/Bosh0113"
+    },
+    {
+      "name": "X (Twitter)",
+      "url": "https://twitter.com/bosh0113"
+    }
+  ],
+  "employment": [
+    {
+      "period": {
+        "en": "April 2025 - Present",
+        "zh": "2025年4月 - 现在",
+        "ja": "2025年4月 - 現在"
+      },
+      "role": {
+        "en": "Research Fellow, Center for Environmental Remote Sensing (CEReS), Chiba University",
+        "zh": "特任研究员, 日本千叶大学环境遥感研究中心 (CEReS)",
+        "ja": "特任研究員, 千葉大学環境リモートセンシング研究センター"
+      }
+    },
+    {
+      "period": {
+        "en": "April 2023 - March 2025",
+        "zh": "2023年4月 - 2025年3月",
+        "ja": "2023年4月 - 2025年3月"
+      },
+      "role": {
+        "en": "Research Fellow-DC2, the Japan Society for the Promotion of Science (JSPS)",
+        "zh": "特别研究员-DC2, 日本学术振兴会 (JSPS)",
+        "ja": "特別研究員-DC2, 日本学術振興会（JSPS）"
+      }
+    },
+    {
+      "period": {
+        "en": "August 2022 - March 2023",
+        "zh": "2022年8月 - 2023年3月",
+        "ja": "2022年8月 - 2023年3月"
+      },
+      "role": {
+        "en": "Technical Assistant, Center for Environmental Remote Sensing (CEReS), Chiba University",
+        "zh": "技术辅佐员, 日本千叶大学环境遥感研究中心 (CEReS)",
+        "ja": "技術補佐員, 千葉大学環境リモートセンシング研究センター"
+      }
+    }
+  ],
+  "education": [
+    {
+      "degree": {
+        "en": "PhD of Engineering",
+        "zh": "博士（工学）",
+        "ja": "博士（工学）"
+      },
+      "period": {
+        "en": "October 2021 - March 2025",
+        "zh": "2021年10月 - 2025年3月",
+        "ja": "2021年10月 - 2025年3月"
+      },
+      "university": {
+        "name": {
+          "en": "Chiba University",
+          "zh": "日本千叶大学",
+          "ja": "千葉大学"
+        },
+        "url": {
+          "en": "https://www.chiba-u.ac.jp/e/index.html",
+          "zh": "https://www.chiba-u.ac.jp",
+          "ja": "https://www.chiba-u.ac.jp"
+        },
+        "icon": "CU",
+        "notes": {
+          "en": [
+            "National University",
+            "Top Global University Project (Type B)"
+          ],
+          "zh": [
+            "日本国立大学",
+            "超级国际化大学计划（B类）"
+          ],
+          "ja": [
+            "国立大学",
+            "スーパーグローバル大学",
+            "「グローバル化牽引型指定校」"
+          ]
+        }
+      },
+      "school": {
+        "name": {
+          "en": "Graduate School of Science and Engineering",
+          "zh": "融合理工学府",
+          "ja": "融合理工学府"
+        },
+        "url": {
+          "en": "https://www.se.chiba-u.jp/en/index.html",
+          "zh": "https://www.se.chiba-u.jp",
+          "ja": "https://www.se.chiba-u.jp"
+        }
+      },
+      "major": {
+        "en": "Division of Earth and Environmental Sciences (Environmental Remote Sensing)",
+        "zh": "地球环境科学专攻（环境遥感课程）",
+        "ja": "地球環境科学專攻 リモートセンシングコース"
+      },
+      "labs": [
+        {
+          "name": {
+            "en": "Ichii Lab.",
+            "zh": "市井研究组",
+            "ja": "市井研究室"
+          },
+          "url": {
+            "en": "https://ceres.chiba-u.jp/lab_wp/ichii/",
+            "zh": "https://ceres.chiba-u.jp/lab_wp/ichii/",
+            "ja": "https://ceres.chiba-u.jp/lab_wp/ichii/"
+          },
+          "icon": "ENVMM"
+        },
+        {
+          "name": {
+            "en": "Center for Environmental Remote Sensing",
+            "zh": "环境遥感研究中心",
+            "ja": "リモートセンシング研究センター"
+          },
+          "url": {
+            "en": "https://ceres.chiba-u.jp/en/top-eng",
+            "zh": "https://ceres.chiba-u.jp",
+            "ja": "https://ceres.chiba-u.jp"
+          },
+          "icon": "CEReS"
+        }
+      ],
+      "field": {
+        "en": "Terrestrial Environmental Monitoring using 3rd Generation Geostationary Satellites",
+        "zh": "利用第三代静止同步卫星的地表环境监测",
+        "ja": "地表環境モニタリングに第3世代静止衛星を使用する"
+      }
+    },
+    {
+      "degree": {
+        "en": "Master of Science",
+        "zh": "硕士（理学）",
+        "ja": "修士（理学）"
+      },
+      "period": {
+        "en": "September 2018 - June 2021",
+        "zh": "2018年9月 - 2021年6月",
+        "ja": "2018年9月 - 2021年6月"
+      },
+      "university": {
+        "name": {
+          "en": "Nanjing Normal University",
+          "zh": "南京师范大学",
+          "ja": "南京師範大学"
+        },
+        "url": {
+          "en": "http://en.njnu.edu.cn/",
+          "zh": "http://www.njnu.edu.cn",
+          "ja": "http://www.njnu.edu.cn/"
+        },
+        "icon": "NNU",
+        "notes": {
+          "en": [
+            "Project 211",
+            "Double first class disciplines university"
+          ],
+          "zh": [
+            "211院校",
+            "“双一流”学科建设高校"
+          ],
+          "ja": [
+            "211プロジェクト",
+            "「双一流」一流学科構築大学"
+          ]
+        }
+      },
+      "school": {
+        "name": {
+          "en": "School of Geography",
+          "zh": "地理科学学院",
+          "ja": "地理科学院"
+        },
+        "url": {
+          "en": "http://dky.njnu.edu.cn/",
+          "zh": "http://dky.njnu.edu.cn",
+          "ja": "http://dky.njnu.edu.cn/"
+        },
+        "icon": "GeoSchool"
+      },
+      "major": {
+        "en": "Cartography and Geographical Information System",
+        "zh": "地图学与地理信息系统",
+        "ja": "地図学と地理情報システム"
+      },
+      "majorNotes": {
+        "en": [
+          "First Class Academic Discipline",
+          "Our major is rated A+ in the domestic university rankings"
+        ],
+        "zh": [
+          "一级学科地理学为“双一流”学科",
+          "本校此专业在国内大学排名中被评为A+"
+        ],
+        "ja": [
+          "「双一流」一流学科",
+          "本大学のこの専攻は国内大学ランキングではA+と評価されている"
+        ]
+      },
+      "labs": [
+        {
+          "name": {
+            "en": "OpenGMS Team",
+            "zh": "OpenGMS研究组",
+            "ja": "OpenGMSチーム"
+          },
+          "url": {
+            "en": "http://opengmsteam.com",
+            "zh": "http://opengmsteam.com",
+            "ja": "http://opengmsteam.com"
+          },
+          "icon": "OGMS"
+        },
+        {
+          "name": {
+            "en": "Key Laboratory of Virtual Geographic Environment (Ministry of Education of PRC)",
+            "zh": "虚拟地理环境教育部重点实验室",
+            "ja": "虚拟地理環境教育部重点実験室"
+          },
+          "url": {
+            "en": "http://vgekl.njnu.edu.cn",
+            "zh": "http://vgekl.njnu.edu.cn",
+            "ja": "http://vgekl.njnu.edu.cn"
+          }
+        }
+      ],
+      "field": {
+        "en": "Collaborative Modeling Environment, Hydrological Simulation, Web GIS",
+        "zh": "协同建模环境，水文模拟，Web GIS",
+        "ja": "協同モデリング環境、水文シミュレーション、Web GIS"
+      }
+    },
+    {
+      "degree": {
+        "en": "Bachelor of Science",
+        "zh": "学士（理学）",
+        "ja": "学士（理学）"
+      },
+      "period": {
+        "en": "September 2014 - June 2018",
+        "zh": "2014年9月 - 2018年6月",
+        "ja": "2014年9月 - 2018年6月"
+      },
+      "university": {
+        "name": {
+          "en": "Nanjing University of Information Science & Technology",
+          "zh": "南京信息工程大学",
+          "ja": "南京信息工程大学"
+        },
+        "url": {
+          "en": "https://en.nuist.edu.cn/",
+          "zh": "https://www.nuist.edu.cn/",
+          "ja": "https://www.nuist.edu.cn/"
+        },
+        "icon": "Nuist",
+        "notes": {
+          "en": [
+            "National Key University",
+            "Double first class disciplines university"
+          ],
+          "zh": [
+            "全国重点大学",
+            "“双一流”学科建设高校"
+          ],
+          "ja": [
+            "全国重点大学",
+            "「双一流」一流学科構築大学"
+          ]
+        }
+      },
+      "school": {
+        "name": {
+          "en": "School of Geographical Sciences",
+          "zh": "地理科学学院",
+          "ja": "地理科学院"
+        },
+        "url": {
+          "en": "https://geography.nuist.edu.cn/",
+          "zh": "https://geography.nuist.edu.cn/",
+          "ja": "https://geography.nuist.edu.cn/"
+        }
+      },
+      "major": {
+        "en": "Geographic Information Science",
+        "zh": "地理信息科学",
+        "ja": "地理情報科学"
+      },
+      "courses": {
+        "en": "Physical/Economic/Human Geography, Geology and Geomorphology, Meteorology and Climatology, Cartography, Theory of Remote Sensing, Surveying, Global Positioning System, Fundamentals of GIS Algorithms, Geostatistics, Principle and Methodology of DEM, Theory on Spatical Database, etc.",
+        "zh": "自然/经济/人文地理学、地质学与地貌学、气象学与气候学、 地图学、遥感原理、测量学、全球定位系统、GIS算法基础、地统计学、数字高程模型原理与方法、空间数据库原理等",
+        "ja": "自然/経済/人文地理学、地質学と地形学、気象学と気候学、 地図学、リモートセンシングの原理、测量学、グローバル・ポジショニング・システム、GISアルゴリズム基礎、 地統計学、DEM原則と方法論、空間データベースの原理など"
+      }
+    }
+  ],
+  "skills": {
+    "main": {
+      "title": {
+        "en": "Skills",
+        "zh": "专业技能",
+        "ja": "スキル"
+      },
+      "items": [
+        {
+          "label": {
+            "en": "Programming Language",
+            "zh": "编程语言",
+            "ja": "プログラミング言語"
+          },
+          "value": "Python, HTML, CSS, JavaScript, Java"
+        },
+        {
+          "label": {
+            "en": "Application Software",
+            "zh": "应用软件",
+            "ja": "ソフトウェア"
+          },
+          "value": "ArcGIS, QGIS, ENVI, Photoshop"
+        },
+        {
+          "label": {
+            "en": "Models & Methods",
+            "zh": "模型方法",
+            "ja": "模型&方法"
+          },
+          "value": "SWMM, 6SV, PT-JPL"
+        },
+        {
+          "label": {
+            "en": "Web protocol",
+            "zh": "Web协议",
+            "ja": "Webプロトコル"
+          },
+          "value": "Http, WebSocket, WebRTC"
+        },
+        {
+          "label": {
+            "en": "Application Framework",
+            "zh": "Web开发框架",
+            "ja": "アプリケーションフレームワーク"
+          },
+          "value": "Vue.js, Spring Boot"
+        },
+        {
+          "label": {
+            "en": "Database Program",
+            "zh": "数据库",
+            "ja": "データベース"
+          },
+          "value": "MongoDB, ACCESS"
+        },
+        {
+          "label": {
+            "en": "Server",
+            "zh": "服务器相关",
+            "ja": "サーバー"
+          },
+          "value": "Window, Linux, Tomcat, Nginx"
+        },
+        {
+          "label": {
+            "en": "Others",
+            "zh": "其他技术",
+            "ja": "その他の技術"
+          },
+          "value": "GeoTrellis, GDAL, TauDEM, jQuery, Git, Thymeleaf"
+        }
+      ]
+    },
+    "other": {
+      "title": {
+        "en": "Skills still being learned",
+        "zh": "用过且了解的专业技能",
+        "ja": "その他使用方法を理解したスキル"
+      },
+      "items": [
+        {
+          "label": {
+            "en": "Programming Language",
+            "zh": "编程语言",
+            "ja": "プログラミング言語"
+          },
+          "value": "C, C++, C#, VB"
+        },
+        {
+          "label": {
+            "en": "Application Software",
+            "zh": "应用软件",
+            "ja": "ソフトウェア"
+          },
+          "value": "AutoCAD, SketchUp"
+        },
+        {
+          "label": {
+            "en": "Models & Methods",
+            "zh": "模型方法",
+            "ja": "模型&方法"
+          },
+          "value": "LISFLOOD, SWAT Model"
+        },
+        {
+          "label": {
+            "en": "Database Program",
+            "zh": "数据库",
+            "ja": "データベース"
+          },
+          "value": "MySQL"
+        },
+        {
+          "label": {
+            "en": "Others",
+            "zh": "其他技术",
+            "ja": "その他の技術"
+          },
+          "value": "Cesium, OpenLayers, Leaflet"
+        }
+      ]
+    }
+  },
+  "hobbies": {
+    "en": "Photography, Swimming, Cycling, J-Pop, Cucurbit flute",
+    "zh": "摄影，游泳，骑行，J-Pop，葫芦丝",
+    "ja": "撮影、水泳、サイクリング、J-Pop、ひょうたん笛"
+  }
+}

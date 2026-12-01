@@ -1,0 +1,66 @@
+---
+import { Image, getImage } from 'astro:assets';
+import { imagesIn } from '../images';
+
+interface Props {
+  folder?: string;
+  alt?: string;
+  /** Minimum thumbnail width in px; the grid fills the row with as many as fit. */
+  min?: number;
+  /** "cover" crops photos to a uniform tile; "contain" shows whole figures. */
+  fit?: 'cover' | 'contain';
+}
+const { folder, alt = '', min = 150, fit = 'cover' } = Astro.props;
+const images = await Promise.all(
+  imagesIn(folder).map(async (src) => ({
+    src,
+    full: await getImage({ src, width: Math.min(src.width, 1600), format: 'webp', quality: 80 }),
+  }))
+);
+---
+
+{
+  images.length > 0 && (
+    <div class:list={['gallery', fit]} style={`--min:${min}px`}>
+      {images.map(({ src, full }) => (
+        <a href={full.src} data-lightbox>
+          <Image src={src} alt={alt} width={Math.min(src.width, min * 3)} format="webp" quality={75} loading="lazy" />
+        </a>
+      ))}
+    </div>
+  )
+}
+
+<style>
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(var(--min), 40%), 1fr));
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .gallery a {
+    display: block;
+    aspect-ratio: 4 / 3;
+    border-radius: 6px;
+    overflow: hidden;
+    cursor: zoom-in;
+    background: var(--border);
+  }
+  .gallery.contain a {
+    background: #fff;
+    border: 1px solid var(--border);
+  }
+  .gallery img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.2s;
+  }
+  .gallery.contain img {
+    object-fit: contain;
+  }
+  .gallery a:hover img {
+    transform: scale(1.03);
+  }
+</style>

@@ -1,0 +1,171 @@
+---
+import Base from '../../layouts/Base.astro';
+import Gallery from '../../components/Gallery.astro';
+import { l, t, langPaths, type Lang } from '../../i18n';
+import research from '../../data/research.json';
+
+export const getStaticPaths = langPaths;
+const { lang } = Astro.props as { lang: Lang };
+const ui = t(lang);
+
+const years = [...new Set(research.presentations.map((p) => p.year))].sort((a, b) => b - a);
+---
+
+<Base lang={lang} page="research" title={ui.nav.research}>
+  <section>
+    <h2>{ui.currentResearch}</h2>
+    <div class="card">
+      <h3>{l(research.current.topic, lang)}</h3>
+      <p><span class="muted">{ui.purpose}:</span> {l(research.current.goal, lang)}</p>
+      <Gallery folder={research.current.images} min={240} fit="contain" />
+    </div>
+  </section>
+
+  <section>
+    <h2>{ui.publications}</h2>
+    <h3 class="sub">{ui.inPreparation}</h3>
+    <ul class="pubs">
+      {research.inPreparation.map((p) => <li set:html={p} />)}
+    </ul>
+    <h3 class="sub">{ui.published}</h3>
+    <ol class="pubs" reversed>
+      {
+        research.publications.map((p) => (
+          <li>
+            <span set:html={p.citation} />
+            {p.url && (
+              <>
+                {' '}
+                <a href={p.url} target="_blank" rel="noopener" class="doi">
+                  {p.url.replace(/^https?:\/\/(dx\.)?doi\.org\//, 'doi:')}
+                </a>
+              </>
+            )}
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section>
+    <h2>{ui.presentations}</h2>
+    {
+      years.map((y) => (
+        <div class="year-group">
+          <h3 class="year-label">{y}</h3>
+          <ul class="pubs small">
+            {research.presentations
+              .filter((p) => p.year === y)
+              .map((p) => (
+                <li set:html={p.citation} />
+              ))}
+          </ul>
+        </div>
+      ))
+    }
+  </section>
+
+  <section>
+    <h2>{ui.projects}</h2>
+    <ul class="plain projects">
+      {
+        research.projects.map((p) => (
+          <li>
+            <span class="year">{l(p.period, lang)}</span>
+            <span>
+              {p.url ? (
+                <a href={p.url} target="_blank" rel="noopener">
+                  {l(p.title, lang)}
+                </a>
+              ) : (
+                l(p.title, lang)
+              )}
+            </span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section>
+    <h2>{ui.theses}</h2>
+    <dl class="theses">
+      {
+        research.theses.map((x) => (
+          <>
+            <dt>{l(x.degree, lang)}</dt>
+            <dd>{l(x.title, lang)}</dd>
+          </>
+        ))
+      }
+    </dl>
+  </section>
+</Base>
+
+<style>
+  .sub {
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-weight: 600;
+    margin-top: 16px;
+  }
+  .pubs {
+    padding-left: 1.6em;
+    margin: 0 0 8px;
+  }
+  .pubs li {
+    margin-bottom: 10px;
+    padding-left: 4px;
+  }
+  .pubs :global(strong) {
+    color: var(--accent);
+  }
+  .pubs.small {
+    font-size: 0.93rem;
+    list-style: none;
+    padding-left: 0;
+  }
+  .doi {
+    font-size: 0.88rem;
+    white-space: nowrap;
+  }
+  .year-group {
+    display: grid;
+    grid-template-columns: 4em 1fr;
+    gap: 12px;
+    margin-bottom: 8px;
+  }
+  .year-label {
+    color: var(--muted);
+    font-variant-numeric: tabular-nums;
+  }
+  .projects li {
+    display: grid;
+    grid-template-columns: 12em 1fr;
+    gap: 16px;
+    padding: 6px 0;
+    border-bottom: 1px dashed var(--border);
+  }
+  .theses {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 8px 16px;
+  }
+  .theses dt {
+    color: var(--muted);
+  }
+  .theses dd {
+    margin: 0;
+  }
+  @media (max-width: 640px) {
+    .year-group,
+    .projects li,
+    .theses {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+    .theses dd {
+      margin-bottom: 10px;
+    }
+  }
+</style>
