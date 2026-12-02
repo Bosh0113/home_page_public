@@ -460,8 +460,8 @@
     "ja": "撮影、水泳、サイクリング、J-Pop、ひょうたん笛"
   },
   "summary": {
-    "en": "I study the land surface from geostationary orbit. Using next-generation geostationary satellites such as Himawari-8/9, I monitor terrestrial evapotranspiration, surface reflectance and vegetation dynamics across the Asia–Pacific region every 10 minutes — capturing diurnal changes that once-a-day polar-orbiting observations miss.",
-    "zh": "我从静止轨道观测陆地表面。利用 Himawari-8/9 等新一代静止气象卫星，以约 10 分钟的时间分辨率监测亚太地区的陆面蒸散发、地表反射率和植被动态，捕捉每天仅过境一次的极轨卫星难以发现的日内变化。",
+    "en": "I study the land surface from geostationary orbit. Using next-generation geostationary satellites such as Himawari-8/9, I monitor terrestrial evapotranspiration, surface reflectance and vegetation dynamics across the Asia–Oceania region every 10 minutes — capturing diurnal changes that once-a-day polar-orbiting observations miss.",
+    "zh": "我从静止轨道观测陆地表面。利用 Himawari-8/9 等新一代静止气象卫星，以约 10 分钟的时间分辨率监测亚洲—大洋洲地区的陆面蒸散发、地表反射率和植被动态，捕捉每天仅过境一次的极轨卫星难以发现的日内变化。",
     "ja": "静止軌道から陸面を観測しています。ひまわり8/9号などの新世代静止気象衛星を用いて、アジア・オセアニア域の蒸発散・地表面反射率・植生動態を約10分間隔でモニタリングし、1日1回観測の極軌道衛星では捉えにくい日内変化の把握を目指しています。"
   },
   "keywords": {
